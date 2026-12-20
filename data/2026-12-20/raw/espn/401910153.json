@@ -399,8 +399,6 @@
           "homeShootoutScore": "0",
           "awayShootoutScore": "0",
           "gameResult": "W",
-          "leagueName": "National Basketball Association",
-          "leagueAbbreviation": "NBA",
           "opponent": {
             "id": "18",
             "uid": "s:40~l:46~t:18",
@@ -465,7 +463,9 @@
               }
             ]
           },
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png"
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+          "leagueName": "National Basketball Association",
+          "leagueAbbreviation": "NBA"
         },
         {
           "id": "401910108",
@@ -487,6 +487,8 @@
           "homeShootoutScore": "0",
           "awayShootoutScore": "0",
           "gameResult": "W",
+          "leagueName": "National Basketball Association",
+          "leagueAbbreviation": "NBA",
           "opponent": {
             "id": "4",
             "uid": "s:40~l:46~t:4",
@@ -551,9 +553,7 @@
               }
             ]
           },
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-          "leagueName": "National Basketball Association",
-          "leagueAbbreviation": "NBA"
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png"
         },
         {
           "id": "401910125",
@@ -575,8 +575,6 @@
           "homeShootoutScore": "0",
           "awayShootoutScore": "0",
           "gameResult": "L",
-          "leagueName": "National Basketball Association",
-          "leagueAbbreviation": "NBA",
           "opponent": {
             "id": "29",
             "uid": "s:40~l:46~t:29",
@@ -641,7 +639,9 @@
               }
             ]
           },
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+          "leagueName": "National Basketball Association",
+          "leagueAbbreviation": "NBA"
         },
         {
           "id": "401910134",
@@ -908,6 +908,8 @@
           "homeShootoutScore": "0",
           "awayShootoutScore": "0",
           "gameResult": "W",
+          "leagueName": "National Basketball Association",
+          "leagueAbbreviation": "NBA",
           "opponent": {
             "id": "16",
             "uid": "s:40~l:46~t:16",
@@ -972,9 +974,7 @@
               }
             ]
           },
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-          "leagueName": "National Basketball Association",
-          "leagueAbbreviation": "NBA"
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
         },
         {
           "id": "401910103",
@@ -1172,6 +1172,8 @@
           "homeShootoutScore": "0",
           "awayShootoutScore": "0",
           "gameResult": "W",
+          "leagueName": "National Basketball Association",
+          "leagueAbbreviation": "NBA",
           "opponent": {
             "id": "3",
             "uid": "s:40~l:46~t:3",
@@ -1236,9 +1238,7 @@
               }
             ]
           },
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-          "leagueName": "National Basketball Association",
-          "leagueAbbreviation": "NBA"
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
         }
       ]
     }
@@ -1426,27 +1426,11 @@
                   "displayName": "Guard",
                   "abbreviation": "G"
                 },
-                "status": "Day-To-Day",
-                "injuries": {
-                  "status": "Day-To-Day",
-                  "date": "2026-12-19T21:42Z",
-                  "type": {
-                    "id": "6",
-                    "name": "INJURY_STATUS_DAYTODAY",
-                    "description": "day-to-day",
-                    "abbreviation": "DD"
-                  },
-                  "details": {
-                    "fantasyStatus": {
-                      "description": "GTD",
-                      "abbreviation": "GTD",
-                      "displayDescription": "GTD"
-                    },
-                    "type": "Hamstring",
-                    "location": "Leg",
-                    "detail": "Soreness",
-                    "returnDate": "2026-12-20"
-                  }
+                "status": {
+                  "id": "1",
+                  "name": "Active",
+                  "type": "active",
+                  "abbreviation": "Active"
                 }
               },
               "statistics": [
@@ -2345,127 +2329,7 @@
           }
         ]
       },
-      "injuries": [
-        {
-          "status": "Day-To-Day",
-          "date": "2026-12-19T21:46Z",
-          "athlete": {
-            "id": "3059319",
-            "uid": "s:40~l:46~a:3059319",
-            "guid": "064c19d0-6527-6a21-ca99-fdfb296fe05d",
-            "lastName": "Wiggins",
-            "fullName": "Andrew Wiggins",
-            "displayName": "Andrew Wiggins",
-            "shortName": "A. Wiggins",
-            "links": [
-              {
-                "rel": [
-                  "playercard",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nba/player/_/id/3059319/andrew-wiggins",
-                "text": "Player Card"
-              }
-            ],
-            "headshot": {
-              "href": "https://a.espncdn.com/i/headshots/nba/players/full/3059319.png",
-              "alt": "Andrew Wiggins"
-            },
-            "jersey": "22",
-            "position": {
-              "name": "Forward",
-              "displayName": "Forward",
-              "abbreviation": "F"
-            },
-            "collegeAthlete": {
-              "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/67429?lang=en&region=us"
-            },
-            "status": {
-              "id": "1",
-              "name": "Active",
-              "type": "active",
-              "abbreviation": "Active"
-            }
-          },
-          "type": {
-            "id": "6",
-            "name": "INJURY_STATUS_DAYTODAY",
-            "description": "day-to-day",
-            "abbreviation": "DD"
-          },
-          "details": {
-            "fantasyStatus": {
-              "description": "GTD",
-              "abbreviation": "GTD",
-              "displayDescription": "GTD"
-            },
-            "type": "Personal",
-            "location": "Other",
-            "returnDate": "2026-12-20"
-          }
-        },
-        {
-          "status": "Day-To-Day",
-          "date": "2026-12-19T21:42Z",
-          "athlete": {
-            "id": "4278053",
-            "uid": "s:40~l:46~a:4278053",
-            "guid": "b35bafd9-3d93-3a83-c88a-6c08e851afa3",
-            "lastName": "Mitchell",
-            "fullName": "Davion Mitchell",
-            "displayName": "Davion Mitchell",
-            "shortName": "D. Mitchell",
-            "links": [
-              {
-                "rel": [
-                  "playercard",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nba/player/_/id/4278053/davion-mitchell",
-                "text": "Player Card"
-              }
-            ],
-            "headshot": {
-              "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278053.png",
-              "alt": "Davion Mitchell"
-            },
-            "jersey": "2",
-            "position": {
-              "name": "Guard",
-              "displayName": "Guard",
-              "abbreviation": "G"
-            },
-            "collegeAthlete": {
-              "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/4278053?lang=en&region=us"
-            },
-            "status": {
-              "id": "1",
-              "name": "Active",
-              "type": "active",
-              "abbreviation": "Active"
-            }
-          },
-          "type": {
-            "id": "6",
-            "name": "INJURY_STATUS_DAYTODAY",
-            "description": "day-to-day",
-            "abbreviation": "DD"
-          },
-          "details": {
-            "fantasyStatus": {
-              "description": "GTD",
-              "abbreviation": "GTD",
-              "displayDescription": "GTD"
-            },
-            "type": "Hamstring",
-            "location": "Leg",
-            "detail": "Soreness",
-            "returnDate": "2026-12-20"
-          }
-        }
-      ]
+      "injuries": []
     },
     {
       "team": {
@@ -2662,7 +2526,7 @@
     {
       "provider": {
         "id": "100",
-        "name": "Draft Kings",
+        "name": "DraftKings",
         "priority": 1,
         "logos": [
           {
@@ -2680,14 +2544,14 @@
         ]
       },
       "details": "MIA -13.5",
-      "overUnder": 233.5,
+      "overUnder": 232.5,
       "spread": -13.5,
-      "overOdds": -110.0,
-      "underOdds": -110.0,
+      "overOdds": -107.0,
+      "underOdds": -113.0,
       "awayTeamOdds": {
         "favorite": false,
         "underdog": true,
-        "moneyLine": 480,
+        "moneyLine": 504,
         "spreadOdds": -105.0,
         "team": {
           "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/seasons/2027/teams/23?lang=en&region=us"
@@ -2698,7 +2562,7 @@
       "homeTeamOdds": {
         "favorite": true,
         "underdog": false,
-        "moneyLine": -660,
+        "moneyLine": -700,
         "spreadOdds": -115.0,
         "team": {
           "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/seasons/2027/teams/14?lang=en&region=us"
@@ -2713,7 +2577,7 @@
             "home",
             "desktop",
             "bets",
-            "draft-kings"
+            "draftkings"
           ],
           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217283%3Foutcomes%3D0ML87739805_1",
           "text": "Home Bet",
@@ -2737,7 +2601,7 @@
             "away",
             "desktop",
             "bets",
-            "draft-kings"
+            "draftkings"
           ],
           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217283%3Foutcomes%3D0ML87739805_3",
           "text": "Away Bet",
@@ -2810,7 +2674,7 @@
             "desktop",
             "bets"
           ],
-          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217283%3Foutcomes%3D0OU87739805O23350_1",
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217283%3Foutcomes%3D0OU87739805O23250_1",
           "text": "Over Odds",
           "shortText": "Over Odds",
           "isExternal": true,
@@ -2823,7 +2687,7 @@
               "gameId": 401910153,
               "betSide": "over",
               "betType": "straight",
-              "betDetails": "Over:233.5"
+              "betDetails": "Over:232.5"
             }
           }
         },
@@ -2834,7 +2698,7 @@
             "desktop",
             "bets"
           ],
-          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217283%3Foutcomes%3D0OU87739805U23350_3",
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217283%3Foutcomes%3D0OU87739805U23250_3",
           "text": "Under Odds",
           "shortText": "Under Odds",
           "isExternal": true,
@@ -2847,7 +2711,7 @@
               "gameId": 401910153,
               "betSide": "under",
               "betType": "straight",
-              "betDetails": "Under:233.5"
+              "betDetails": "Under:232.5"
             }
           }
         },
@@ -2870,14 +2734,14 @@
         "shortDisplayName": "ML",
         "home": {
           "close": {
-            "odds": "-660",
+            "odds": "-700",
             "link": {
               "language": "en-US",
               "rel": [
                 "home",
                 "desktop",
                 "bets",
-                "draft-kings"
+                "draftkings"
               ],
               "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217283%3Foutcomes%3D0ML87739805_1",
               "text": "Home Bet",
@@ -2902,14 +2766,14 @@
         },
         "away": {
           "close": {
-            "odds": "+480",
+            "odds": "+504",
             "link": {
               "language": "en-US",
               "rel": [
                 "away",
                 "desktop",
                 "bets",
-                "draft-kings"
+                "draftkings"
               ],
               "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217283%3Foutcomes%3D0ML87739805_3",
               "text": "Away Bet",
@@ -3010,8 +2874,8 @@
         "shortDisplayName": "Total",
         "over": {
           "close": {
-            "line": "o233.5",
-            "odds": "-110",
+            "line": "o232.5",
+            "odds": "-107",
             "link": {
               "language": "en-US",
               "rel": [
@@ -3019,7 +2883,7 @@
                 "desktop",
                 "bets"
               ],
-              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217283%3Foutcomes%3D0OU87739805O23350_1",
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217283%3Foutcomes%3D0OU87739805O23250_1",
               "text": "Over Odds",
               "shortText": "Over Odds",
               "isExternal": true,
@@ -3032,7 +2896,7 @@
                   "gameId": 401910153,
                   "betSide": "over",
                   "betType": "straight",
-                  "betDetails": "Over:233.5"
+                  "betDetails": "Over:232.5"
                 }
               }
             }
@@ -3044,8 +2908,8 @@
         },
         "under": {
           "close": {
-            "line": "u233.5",
-            "odds": "-110",
+            "line": "u232.5",
+            "odds": "-113",
             "link": {
               "language": "en-US",
               "rel": [
@@ -3053,7 +2917,7 @@
                 "desktop",
                 "bets"
               ],
-              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217283%3Foutcomes%3D0OU87739805U23350_3",
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217283%3Foutcomes%3D0OU87739805U23250_3",
               "text": "Under Odds",
               "shortText": "Under Odds",
               "isExternal": true,
@@ -3066,7 +2930,7 @@
                   "gameId": 401910153,
                   "betSide": "under",
                   "betType": "straight",
-                  "betDetails": "Under:233.5"
+                  "betDetails": "Under:232.5"
                 }
               }
             }
@@ -3242,6 +3106,20 @@
       "records": []
     }
   ],
+  "predictor": {
+    "header": "Matchup Predictor",
+    "homeTeam": {
+      "id": "14",
+      "gameProjection": "87.9",
+      "teamChanceLoss": "12.1"
+    },
+    "awayTeam": {
+      "id": "23",
+      "gameProjection": "12.1",
+      "teamChanceLoss": "87.9"
+    }
+  },
+  "winprobability": [],
   "news": {
     "header": "NBA News",
     "link": {
@@ -3258,6 +3136,309 @@
       "isPremium": false
     },
     "articles": [
+      {
+        "id": 50836816,
+        "nowId": "1-50836816",
+        "contentKey": "50836816-1-6-1",
+        "dataSourceIdentifier": "533c826bea019",
+        "type": "Story",
+        "headline": "Fantasy adds, NBA bets to make for Sunday: Jared McCain to step up for Thunder?",
+        "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+        "lastModified": "2026-12-20T15:49:32Z",
+        "published": "2026-12-20T15:49:32Z",
+        "images": [
+          {
+            "dataSourceIdentifier": "de2f69cc56a56",
+            "id": 50837866,
+            "type": "header",
+            "name": "Jared McCain [576x324]",
+            "caption": "Jared McCain looks to step up for the Oklahoma City Thunder after Ajay Mitchell was lost for the season.",
+            "alt": "ared McCain #3 of the Oklahoma City Thunder reacts following a three point basket during the second half of the game against the Charlotte Hornets.",
+            "credit": "Jared C. Tilton/Getty Images",
+            "height": 324,
+            "width": 576,
+            "url": "https://a.espncdn.com/photo/2026/1220/r1762347_576x324_16-9.jpg"
+          }
+        ],
+        "categories": [
+          {
+            "id": 12025,
+            "type": "league",
+            "guid": "12c6e39f-b760-49b1-8e4c-b3eb90814c34",
+            "description": "Fantasy NBA",
+            "sportId": 0,
+            "leagueId": 3090,
+            "league": {
+              "id": 3090,
+              "description": "Fantasy NBA"
+            }
+          },
+          {
+            "id": 129403,
+            "type": "topic",
+            "guid": "35ca0660-5953-cf5d-cd90-758abb379355",
+            "description": "news - nba",
+            "sportId": 0,
+            "topicId": 122
+          },
+          {
+            "id": 152380,
+            "type": "topic",
+            "guid": "db281b05-18c1-d96f-e85b-0688b06f2854",
+            "description": "news - fantasy basketball",
+            "sportId": 0,
+            "topicId": 400
+          },
+          {
+            "id": 141870,
+            "type": "topic",
+            "guid": "ca127063-3a37-f49a-a3fc-0eeb89492361",
+            "description": "news - fantasy",
+            "sportId": 0,
+            "topicId": 240
+          },
+          {
+            "id": 409228,
+            "type": "topic",
+            "guid": "3d170ccb-7b75-54f1-78c4-cfbf3ee3322d",
+            "description": "fantasy",
+            "sportId": 0,
+            "topicId": 785
+          },
+          {
+            "id": 9577,
+            "type": "league",
+            "uid": "s:40~l:46",
+            "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
+            "description": "NBA",
+            "sportId": 46,
+            "leagueId": 46,
+            "league": {
+              "id": 46,
+              "description": "NBA",
+              "abbreviation": "NBA",
+              "links": {
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/nba/"
+                  }
+                },
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/nba/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 632624,
+            "type": "athlete",
+            "uid": "s:40~l:46~a:5093267",
+            "guid": "8cca71b9-6ade-316f-9b13-a2486e0dbd46",
+            "description": "Collin Murray-Boyles",
+            "sportId": 46,
+            "athleteId": 5093267,
+            "athlete": {
+              "id": 5093267,
+              "description": "Collin Murray-Boyles",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/5093267/collin-murray-boyles"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/5093267/collin-murray-boyles"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 632844,
+            "type": "athlete",
+            "uid": "s:40~l:46~a:4683778",
+            "guid": "8c566cd5-1e08-353e-8490-f62a71496016",
+            "description": "Jared McCain",
+            "sportId": 46,
+            "athleteId": 4683778,
+            "athlete": {
+              "id": 4683778,
+              "description": "Jared McCain",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/4683778/jared-mccain"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/4683778/jared-mccain"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 533801,
+            "type": "athlete",
+            "uid": "s:40~l:46~a:4433192",
+            "guid": "a610b84c-69a2-3ab4-abce-9dddb1f0b479",
+            "description": "Tari Eason",
+            "sportId": 46,
+            "athleteId": 4433192,
+            "athlete": {
+              "id": 4433192,
+              "description": "Tari Eason",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/4433192/tari-eason"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/4433192/tari-eason"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 737780,
+            "type": "athlete",
+            "uid": "s:40~l:46~a:5149077",
+            "guid": "1dd66245-2304-3bf6-8320-8aea30844014",
+            "description": "Kingston Flemings",
+            "sportId": 46,
+            "athleteId": 5149077,
+            "athlete": {
+              "id": 5149077,
+              "description": "Kingston Flemings",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/5149077/kingston-flemings"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/5149077/kingston-flemings"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 737794,
+            "type": "athlete",
+            "uid": "s:40~l:46~a:5082206",
+            "guid": "d34296c4-a308-3512-81e8-49f80c2b9b71",
+            "description": "Brayden Burries",
+            "sportId": 46,
+            "athleteId": 5082206,
+            "athlete": {
+              "id": 5082206,
+              "description": "Brayden Burries",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/5082206/brayden-burries"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/5082206/brayden-burries"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 737880,
+            "type": "athlete",
+            "uid": "s:40~l:46~a:5101761",
+            "guid": "2db2923f-89bb-30ea-8406-5f92a2b24636",
+            "description": "Mikel Brown Jr",
+            "sportId": 46,
+            "athleteId": 5101761,
+            "athlete": {
+              "id": 5101761,
+              "description": "Mikel Brown Jr",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/5101761/mikel-brown-jr"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/5101761/mikel-brown-jr"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 633090,
+            "type": "athlete",
+            "uid": "s:40~l:46~a:4845367",
+            "guid": "26c7892b-12d0-3b1d-9645-f881921a1a20",
+            "description": "Stephon Castle",
+            "sportId": 46,
+            "athleteId": 4845367,
+            "athlete": {
+              "id": 4845367,
+              "description": "Stephon Castle",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/4845367/stephon-castle"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/4845367/stephon-castle"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 701343,
+            "type": "contributor",
+            "guid": "85cd03e0-50b4-387e-9711-d7faa737259f",
+            "description": "Jim McCormick",
+            "slug": "jim-mccormick",
+            "contributor": {
+              "id": 1749,
+              "description": "Jim McCormick"
+            }
+          }
+        ],
+        "byline": "Jim McCormick",
+        "links": {
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/sports/news/50836816"
+            }
+          },
+          "app": {
+            "sportscenter": {
+              "href": "sportscenter://x-callback-url/showStory?uid=50836816"
+            }
+          },
+          "mobile": {
+            "href": "http://m.espn.go.com/wireless/story?storyId=50836816"
+          },
+          "web": {
+            "href": "https://www.espn.com/fantasy/basketball/story/_/id/50836816/fantasy-basketball-tips-nba-betting-picks-today"
+          }
+        },
+        "premium": false
+      },
       {
         "id": 50835771,
         "nowId": "1-50835771",
@@ -4309,260 +4490,9 @@
           }
         },
         "premium": false
-      },
-      {
-        "id": 50834991,
-        "nowId": "1-50834991",
-        "contentKey": "50834991-1-21-1",
-        "dataSourceIdentifier": "8e510a041c1c2",
-        "type": "Recap",
-        "headline": "Reaves scores 27, Lakers beat Nuggets without Doncic, 114-106",
-        "description": "\u2014 Austin Reaves scored 27 points, and the short-handed Los Angeles Lakers spoiled the debut of three Denver players with a 114-106 win over the Nuggets on Saturday night.",
-        "lastModified": "2026-12-20T05:03:32Z",
-        "published": "2026-12-20T05:03:32Z",
-        "images": [
-          {
-            "type": "stitcher",
-            "name": "espn.applewatch.awayhome.1",
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.applewatch.awayhome.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.applewatch.homeaway.1",
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.applewatch.homeaway.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.awayhome.16x9.1",
-            "ratio": "16x9",
-            "height": 173,
-            "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.awayhome.16x9.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.homeaway.16x9.1",
-            "ratio": "16x9",
-            "height": 173,
-            "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.homeaway.16x9.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.awayhome.1x1.1",
-            "ratio": "1x1",
-            "height": 308,
-            "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.awayhome.1x1.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.homeaway.1x1.1",
-            "ratio": "1x1",
-            "height": 308,
-            "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.homeaway.1x1.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.awayhome.5x2.1",
-            "ratio": "5x2",
-            "height": 124,
-            "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.awayhome.5x2.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.homeaway.5x2.1",
-            "ratio": "5x2",
-            "height": 124,
-            "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.homeaway.5x2.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.awayhome.16x9.2",
-            "ratio": "16x9",
-            "height": 353,
-            "width": 628,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.awayhome.16x9.2"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.homeaway.16x9.2",
-            "ratio": "16x9",
-            "height": 353,
-            "width": 628,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.homeaway.16x9.2"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.awayhome.5x2.2",
-            "ratio": "5x2",
-            "height": 251,
-            "width": 628,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.awayhome.5x2.2"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.homeaway.5x2.2",
-            "ratio": "5x2",
-            "height": 251,
-            "width": 628,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.homeaway.5x2.2"
-          },
-          {
-            "type": "Media",
-            "name": "Walker Kessler elevates for jam",
-            "caption": "Walker Kessler elevates for jam",
-            "height": 324,
-            "width": 576,
-            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/30961729-21f2-48c5-850f-4af51556306f/30961729-21f2-48c5-850f-4af51556306f.jpg"
-          }
-        ],
-        "categories": [
-          {
-            "id": 9577,
-            "type": "league",
-            "uid": "s:40~l:46",
-            "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
-            "description": "NBA",
-            "sportId": 46,
-            "leagueId": 46,
-            "league": {
-              "id": 46,
-              "description": "NBA",
-              "abbreviation": "NBA",
-              "links": {
-                "mobile": {
-                  "leagues": {
-                    "href": "https://www.espn.com/nba/"
-                  }
-                },
-                "web": {
-                  "leagues": {
-                    "href": "https://www.espn.com/nba/"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 4502,
-            "type": "team",
-            "uid": "s:40~l:46~t:7",
-            "guid": "c4aceb39-0eb9-a30b-1120-9cb5b12b677a",
-            "description": "Denver Nuggets",
-            "sportId": 46,
-            "teamId": 7,
-            "team": {
-              "id": 7,
-              "description": "Denver Nuggets",
-              "abbreviation": "DEN",
-              "shortDisplayName": "Nuggets",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/den/denver-nuggets"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/den/denver-nuggets"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 4630,
-            "type": "team",
-            "uid": "s:40~l:46~t:13",
-            "guid": "2876e98b-b9bc-2920-4319-46e6943f8be4",
-            "description": "Los Angeles Lakers",
-            "sportId": 46,
-            "teamId": 13,
-            "team": {
-              "id": 13,
-              "description": "Los Angeles Lakers",
-              "abbreviation": "LAL",
-              "shortDisplayName": "Lakers",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "type": "event",
-            "uid": "s:40~l:46~e:401910148",
-            "guid": "3c6bf4fa-e3e8-35f5-86b4-83a32ca0f052",
-            "description": "Los Angeles Lakers @ Denver Nuggets",
-            "eventId": 401910148,
-            "event": {
-              "id": 401910148,
-              "sport": "basketball",
-              "league": "nba",
-              "description": "Los Angeles Lakers @ Denver Nuggets",
-              "links": {
-                "mobile": {
-                  "event": {
-                    "href": "https://www.espn.com/nba/game/_/gameId/401910148"
-                  }
-                },
-                "web": {
-                  "event": {
-                    "href": "https://www.espn.com/nba/game/_/gameId/401910148"
-                  }
-                }
-              }
-            }
-          }
-        ],
-        "links": {
-          "api": {
-            "self": {
-              "href": "https://content.core.api.espn.com/v1/sports/news/50834991"
-            }
-          },
-          "app": {
-            "sportscenter": {
-              "href": "sportscenter://x-callback-url/showStory?uid=50834991"
-            }
-          },
-          "mobile": {
-            "href": "http://m.espn.go.com/nba/story?storyId=50834991"
-          },
-          "web": {
-            "href": "http://www.espn.com/nba/recap?gameId=401910148"
-          }
-        },
-        "premium": false
       }
     ]
   },
-  "predictor": {
-    "header": "Matchup Predictor",
-    "homeTeam": {
-      "id": "14",
-      "gameProjection": "87.9",
-      "teamChanceLoss": "12.1"
-    },
-    "awayTeam": {
-      "id": "23",
-      "gameProjection": "12.1",
-      "teamChanceLoss": "87.9"
-    }
-  },
-  "winprobability": [],
   "header": {
     "id": "401910153",
     "uid": "s:40~l:46~e:401910153",
@@ -4583,7 +4513,7 @@
         "commentaryAvailable": false,
         "liveAvailable": false,
         "onWatchESPN": false,
-        "recent": false,
+        "recent": true,
         "wallclockAvailable": false,
         "boxscoreSource": "none",
         "playByPlaySource": "none",
@@ -5055,7 +4985,7 @@
             "awayTeamOdds": {
               "favorite": false,
               "underdog": true,
-              "moneyLine": 480,
+              "moneyLine": 504,
               "spreadOdds": -105.0,
               "open": {
                 "favorite": false,
@@ -5094,12 +5024,12 @@
                   "american": "-105"
                 },
                 "moneyLine": {
-                  "value": 5.8,
-                  "displayValue": "24/5",
-                  "alternateDisplayValue": "+480",
-                  "decimal": 5.8,
-                  "fraction": "24/5",
-                  "american": "+480"
+                  "value": 6.04,
+                  "displayValue": "126/25",
+                  "alternateDisplayValue": "+504",
+                  "decimal": 6.04,
+                  "fraction": "126/25",
+                  "american": "+504"
                 }
               },
               "team": {
@@ -5109,7 +5039,7 @@
             "homeTeamOdds": {
               "favorite": true,
               "underdog": false,
-              "moneyLine": -660,
+              "moneyLine": -700,
               "spreadOdds": -115.0,
               "open": {
                 "favorite": true,
@@ -5148,12 +5078,12 @@
                   "american": "-115"
                 },
                 "moneyLine": {
-                  "value": 1.15,
-                  "displayValue": "5/33",
-                  "alternateDisplayValue": "-660",
-                  "decimal": 1.15,
-                  "fraction": "5/33",
-                  "american": "-660"
+                  "value": 1.14,
+                  "displayValue": "1/7",
+                  "alternateDisplayValue": "-700",
+                  "decimal": 1.14,
+                  "fraction": "1/7",
+                  "american": "-700"
                 }
               },
               "team": {
@@ -5162,24 +5092,24 @@
             },
             "current": {
               "over": {
-                "value": 1.9,
-                "displayValue": "10/11",
-                "alternateDisplayValue": "-110",
-                "decimal": 1.9,
-                "fraction": "10/11",
-                "american": "-110"
+                "value": 1.93,
+                "displayValue": "100/107",
+                "alternateDisplayValue": "-107",
+                "decimal": 1.93,
+                "fraction": "100/107",
+                "american": "-107"
               },
               "under": {
-                "value": 1.9,
-                "displayValue": "10/11",
-                "alternateDisplayValue": "-110",
-                "decimal": 1.9,
-                "fraction": "10/11",
-                "american": "-110"
+                "value": 1.88,
+                "displayValue": "100/113",
+                "alternateDisplayValue": "-113",
+                "decimal": 1.88,
+                "fraction": "100/113",
+                "american": "-113"
               },
               "total": {
-                "alternateDisplayValue": "233.5",
-                "american": "233.5"
+                "alternateDisplayValue": "232.5",
+                "american": "232.5"
               }
             },
             "propBets": [
@@ -5848,77 +5778,77 @@
         "type": "team"
       },
       {
-        "ticketName": "12/20 vs Kings 2694 tickets left",
+        "ticketName": "12/20 vs Kings 2188 tickets left",
         "ticketLink": "https://www.vividseats.com/miami-heat-tickets-kaseya-center-12-20-2026/production/7431018?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "12/21 vs Bulls 3047 tickets left",
+        "ticketName": "12/21 vs Bulls 2927 tickets left",
         "ticketLink": "https://www.vividseats.com/miami-heat-tickets-kaseya-center-12-21-2026/production/7431020?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "12/23 vs Bulls 3508 tickets left",
+        "ticketName": "12/23 vs Bulls 3433 tickets left",
         "ticketLink": "https://www.vividseats.com/miami-heat-tickets-kaseya-center-12-23-2026/production/7431022?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "12/25 @ Celtics 2381 tickets left",
+        "ticketName": "12/25 @ Celtics 2336 tickets left",
         "ticketLink": "https://www.vividseats.com/boston-celtics-tickets-td-garden-12-25-2026--sports-nba-basketball/production/7415389?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "12/27 vs Hornets 3359 tickets left",
+        "ticketName": "12/27 vs Hornets 3342 tickets left",
         "ticketLink": "https://www.vividseats.com/miami-heat-tickets-kaseya-center-12-27-2026/production/7431024?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "12/29 @ Mavericks 2095 tickets left",
+        "ticketName": "12/29 @ Mavericks 2051 tickets left",
         "ticketLink": "https://www.vividseats.com/dallas-mavericks-tickets-american-airlines-center---tx-12-29-2026/production/7431026?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "12/31 @ Thunder 1126 tickets left",
+        "ticketName": "12/31 @ Thunder 1132 tickets left",
         "ticketLink": "https://www.vividseats.com/oklahoma-city-thunder-tickets-paycom-center-12-31-2026/production/7431028?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/2 @ Pelicans 1414 tickets left",
+        "ticketName": "1/2 @ Pelicans 1407 tickets left",
         "ticketLink": "https://www.vividseats.com/new-orleans-pelicans-tickets-smoothie-king-center-1-2-2027/production/7430944?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/5 vs Grizzlies 3411 tickets left",
+        "ticketName": "1/5 vs Grizzlies 3389 tickets left",
         "ticketLink": "https://www.vividseats.com/miami-heat-tickets-kaseya-center-1-5-2027/production/7431030?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/7 @ Nets 3264 tickets left",
+        "ticketName": "1/7 @ Nets 3234 tickets left",
         "ticketLink": "https://www.vividseats.com/brooklyn-nets-tickets-barclays-center-1-7-2027/production/7431032?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/8 @ 76ers 2301 tickets left",
+        "ticketName": "1/8 @ 76ers 2272 tickets left",
         "ticketLink": "https://www.vividseats.com/philadelphia-76ers-tickets-xfinity-mobile-arena-1-8-2027/production/7431034?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/10 vs Pelicans 4349 tickets left",
+        "ticketName": "1/10 vs Pelicans 4351 tickets left",
         "ticketLink": "https://www.vividseats.com/miami-heat-tickets-kaseya-center-1-10-2027/production/7430956?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/12 vs Nets 4781 tickets left",
+        "ticketName": "1/12 vs Nets 4784 tickets left",
         "ticketLink": "https://www.vividseats.com/miami-heat-tickets-kaseya-center-1-12-2027/production/7431036?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/14 @ Knicks 2032 tickets left",
+        "ticketName": "1/14 @ Knicks 2023 tickets left",
         "ticketLink": "https://www.vividseats.com/new-york-knicks-tickets-madison-square-garden-1-14-2027/production/7431038?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/15 @ Raptors 1016 tickets left",
+        "ticketName": "1/15 @ Raptors 1009 tickets left",
         "ticketLink": "https://www.vividseats.com/toronto-raptors-tickets-scotiabank-arena-1-15-2027/production/7431040?wsUser=717",
         "type": "event"
       }
@@ -5927,7 +5857,7 @@
       "opponentTeamName": "Kings",
       "currentTeamName": "Heat",
       "venueName": "Kaseya Center",
-      "summary": "Tickets as low as $19",
+      "summary": "Tickets as low as $26",
       "date": "2026-12-20T23:00Z",
       "dateDay": "Sun",
       "homeAway": "home",
