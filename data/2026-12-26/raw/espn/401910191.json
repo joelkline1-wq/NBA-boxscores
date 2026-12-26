@@ -311,8 +311,6 @@
           "homeShootoutScore": "0",
           "awayShootoutScore": "0",
           "gameResult": "L",
-          "leagueName": "National Basketball Association",
-          "leagueAbbreviation": "NBA",
           "opponent": {
             "id": "5",
             "uid": "s:40~l:46~t:5",
@@ -377,7 +375,9 @@
               }
             ]
           },
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+          "leagueName": "National Basketball Association",
+          "leagueAbbreviation": "NBA"
         },
         {
           "id": "401910137",
@@ -1084,6 +1084,8 @@
           "homeShootoutScore": "0",
           "awayShootoutScore": "0",
           "gameResult": "L",
+          "leagueName": "National Basketball Association",
+          "leagueAbbreviation": "NBA",
           "opponent": {
             "id": "27",
             "uid": "s:40~l:46~t:27",
@@ -1148,9 +1150,7 @@
               }
             ]
           },
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-          "leagueName": "National Basketball Association",
-          "leagueAbbreviation": "NBA"
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png"
         },
         {
           "id": "401910180",
@@ -1172,8 +1172,6 @@
           "homeShootoutScore": "0",
           "awayShootoutScore": "0",
           "gameResult": "L",
-          "leagueName": "National Basketball Association",
-          "leagueAbbreviation": "NBA",
           "opponent": {
             "id": "29",
             "uid": "s:40~l:46~t:29",
@@ -1238,7 +1236,9 @@
               }
             ]
           },
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+          "leagueName": "National Basketball Association",
+          "leagueAbbreviation": "NBA"
         }
       ]
     }
@@ -2769,8 +2769,8 @@
       },
       "injuries": [
         {
-          "status": "Day-To-Day",
-          "date": "2026-12-25T22:06Z",
+          "status": "Out",
+          "date": "2026-12-26T16:51Z",
           "athlete": {
             "id": "5239561",
             "uid": "s:40~l:46~a:5239561",
@@ -2811,20 +2811,20 @@
             }
           },
           "type": {
-            "id": "6",
-            "name": "INJURY_STATUS_DAYTODAY",
-            "description": "day-to-day",
-            "abbreviation": "DD"
+            "id": "4",
+            "name": "INJURY_STATUS_OUT",
+            "description": "out",
+            "abbreviation": "O"
           },
           "details": {
             "fantasyStatus": {
-              "description": "GTD",
-              "abbreviation": "GTD",
-              "displayDescription": "GTD"
+              "description": "OUT",
+              "abbreviation": "OUT",
+              "displayDescription": "Out"
             },
             "type": "Concussion",
             "location": "Head",
-            "returnDate": "2026-12-26"
+            "returnDate": "2026-12-27"
           }
         },
         {
@@ -3444,7 +3444,7 @@
     {
       "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
           {
@@ -3464,12 +3464,12 @@
       "details": "ORL -3.5",
       "overUnder": 216.5,
       "spread": -3.5,
-      "overOdds": -107.0,
-      "underOdds": -113.0,
+      "overOdds": -105.0,
+      "underOdds": -115.0,
       "awayTeamOdds": {
         "favorite": false,
         "underdog": true,
-        "moneyLine": 140,
+        "moneyLine": 136,
         "spreadOdds": -105.0,
         "team": {
           "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/seasons/2027/teams/28?lang=en&region=us"
@@ -3480,7 +3480,7 @@
       "homeTeamOdds": {
         "favorite": true,
         "underdog": false,
-        "moneyLine": -167,
+        "moneyLine": -161,
         "spreadOdds": -115.0,
         "team": {
           "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/seasons/2027/teams/19?lang=en&region=us"
@@ -3495,7 +3495,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
           ],
           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35243023%3Foutcomes%3D0ML87798335_1",
           "text": "Home Bet",
@@ -3519,7 +3519,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
           ],
           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35243023%3Foutcomes%3D0ML87798335_3",
           "text": "Away Bet",
@@ -3652,14 +3652,14 @@
         "shortDisplayName": "ML",
         "home": {
           "close": {
-            "odds": "-167",
+            "odds": "-161",
             "link": {
               "language": "en-US",
               "rel": [
                 "home",
                 "desktop",
                 "bets",
-                "draftkings"
+                "draft-kings"
               ],
               "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35243023%3Foutcomes%3D0ML87798335_1",
               "text": "Home Bet",
@@ -3684,14 +3684,14 @@
         },
         "away": {
           "close": {
-            "odds": "+140",
+            "odds": "+136",
             "link": {
               "language": "en-US",
               "rel": [
                 "away",
                 "desktop",
                 "bets",
-                "draftkings"
+                "draft-kings"
               ],
               "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35243023%3Foutcomes%3D0ML87798335_3",
               "text": "Away Bet",
@@ -3793,7 +3793,7 @@
         "over": {
           "close": {
             "line": "o216.5",
-            "odds": "-107",
+            "odds": "-105",
             "link": {
               "language": "en-US",
               "rel": [
@@ -3827,7 +3827,7 @@
         "under": {
           "close": {
             "line": "u216.5",
-            "odds": "-113",
+            "odds": "-115",
             "link": {
               "language": "en-US",
               "rel": [
@@ -4040,6 +4040,271 @@
       "isPremium": false
     },
     "articles": [
+      {
+        "id": 50884610,
+        "nowId": "1-50884610",
+        "contentKey": "50884610-1-6-1",
+        "dataSourceIdentifier": "5d5c77738c1de",
+        "type": "Story",
+        "headline": "Fantasy basketball adds and NBA bets: Vucevic, Flemings stand out on Saturday",
+        "description": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+        "lastModified": "2026-12-26T17:29:09Z",
+        "published": "2026-12-26T17:29:09Z",
+        "images": [
+          {
+            "dataSourceIdentifier": "c7c2183ee76dc",
+            "id": 50884853,
+            "type": "header",
+            "name": "Nikola Vucevic [1296x729]",
+            "caption": "Nikola Vucevic's role has expanded in Orlando.",
+            "alt": "Nikola Vucevic #9 of the Orlando Magic handles the ball during the game against the Sacramento Kings on December 21, 2026 at Kia Center in Orlando, Florida.",
+            "credit": "Fernando Medina/NBAE via Getty Images",
+            "height": 729,
+            "width": 1296,
+            "url": "https://a.espncdn.com/photo/2026/1226/r1764331_2_1296x729_16-9.jpg"
+          },
+          {
+            "dataSourceIdentifier": "75bc62cf36d04",
+            "id": 50827812,
+            "type": "header",
+            "name": "Jalen Suggs [1296x729]",
+            "caption": "Jalen Suggs put up a career-high 45 points on Friday against the Nets.",
+            "alt": "Jalen Suggs #4 of the Orlando Magic drives to the basket during the game against the Philadelphia 76ers on December 14, 2026 at Kia Center in Orlando, Florida.",
+            "credit": "Fernando Medina/NBAE via Getty Images",
+            "height": 729,
+            "width": 1296,
+            "url": "https://a.espncdn.com/photo/2026/1219/r1761962_2_1296x729_16-9.jpg"
+          }
+        ],
+        "categories": [
+          {
+            "id": 611584,
+            "type": "league",
+            "guid": "550a1e9e-377e-3019-bf5e-19c027d50a49",
+            "description": "Sports Betting",
+            "sportId": 22000,
+            "leagueId": 22000,
+            "league": {
+              "id": 22000,
+              "description": "Sports Betting"
+            }
+          },
+          {
+            "id": 137817,
+            "type": "topic",
+            "guid": "14f579db-79ec-a898-9405-8fec63e16063",
+            "description": "news \u2013 sports betting",
+            "sportId": 0,
+            "topicId": 179
+          },
+          {
+            "id": 129403,
+            "type": "topic",
+            "guid": "35ca0660-5953-cf5d-cd90-758abb379355",
+            "description": "news - nba",
+            "sportId": 0,
+            "topicId": 122
+          },
+          {
+            "id": 9577,
+            "type": "league",
+            "uid": "s:40~l:46",
+            "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
+            "description": "NBA",
+            "sportId": 46,
+            "leagueId": 46,
+            "league": {
+              "id": 46,
+              "description": "NBA",
+              "abbreviation": "NBA",
+              "links": {
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/nba/"
+                  }
+                },
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/nba/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 141870,
+            "type": "topic",
+            "guid": "ca127063-3a37-f49a-a3fc-0eeb89492361",
+            "description": "news - fantasy",
+            "sportId": 0,
+            "topicId": 240
+          },
+          {
+            "id": 152380,
+            "type": "topic",
+            "guid": "db281b05-18c1-d96f-e85b-0688b06f2854",
+            "description": "news - fantasy basketball",
+            "sportId": 0,
+            "topicId": 400
+          },
+          {
+            "id": 737780,
+            "type": "athlete",
+            "uid": "s:40~l:46~a:5149077",
+            "guid": "1dd66245-2304-3bf6-8320-8aea30844014",
+            "description": "Kingston Flemings",
+            "sportId": 46,
+            "athleteId": 5149077,
+            "athlete": {
+              "id": 5149077,
+              "description": "Kingston Flemings",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/5149077/kingston-flemings"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/5149077/kingston-flemings"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 492477,
+            "type": "athlete",
+            "uid": "s:40~l:46~a:4432165",
+            "guid": "bd1767da-2774-3ec3-9c48-f443f0777bf6",
+            "description": "Jalen Suggs",
+            "sportId": 46,
+            "athleteId": 4432165,
+            "athlete": {
+              "id": 4432165,
+              "description": "Jalen Suggs",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/4432165/jalen-suggs"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/4432165/jalen-suggs"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 92031,
+            "type": "athlete",
+            "uid": "s:40~l:46~a:6478",
+            "guid": "2c9b229f-cbd5-8e0b-cf3a-236f74f23867",
+            "description": "Nikola Vucevic",
+            "sportId": 46,
+            "athleteId": 6478,
+            "athlete": {
+              "id": 6478,
+              "description": "Nikola Vucevic",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/6478/nikola-vucevic"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/6478/nikola-vucevic"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 599348,
+            "type": "athlete",
+            "uid": "s:40~l:46~a:4431736",
+            "guid": "29bc5947-de2e-3a0a-abe0-05de2767e34a",
+            "description": "Toumani Camara",
+            "sportId": 46,
+            "athleteId": 4431736,
+            "athlete": {
+              "id": 4431736,
+              "description": "Toumani Camara",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/4431736/toumani-camara"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/4431736/toumani-camara"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 457704,
+            "type": "athlete",
+            "uid": "s:40~l:46~a:4396909",
+            "guid": "524f7f01-f97b-eff0-2090-ba3212148d9e",
+            "description": "Aaron Nesmith",
+            "sportId": 46,
+            "athleteId": 4396909,
+            "athlete": {
+              "id": 4396909,
+              "description": "Aaron Nesmith",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/4396909/aaron-nesmith"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/4396909/aaron-nesmith"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 701343,
+            "type": "contributor",
+            "guid": "85cd03e0-50b4-387e-9711-d7faa737259f",
+            "description": "Jim McCormick",
+            "slug": "jim-mccormick",
+            "contributor": {
+              "id": 1749,
+              "description": "Jim McCormick"
+            }
+          }
+        ],
+        "byline": "Jim McCormick",
+        "links": {
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/sports/news/50884610"
+            }
+          },
+          "app": {
+            "sportscenter": {
+              "href": "sportscenter://x-callback-url/showStory?uid=50884610"
+            }
+          },
+          "mobile": {
+            "href": "http://m.espn.go.com/wireless/story?storyId=50884610"
+          },
+          "web": {
+            "href": "https://www.espn.com/fantasy/basketball/story/_/id/50884610/fantasy-basketball-tips-nba-betting-picks-today"
+          }
+        },
+        "premium": false
+      },
       {
         "id": 50882823,
         "nowId": "1-50882823",
@@ -5377,240 +5642,189 @@
           }
         },
         "premium": false
-      },
-      {
-        "id": 47987750,
-        "nowId": "1-47987750",
-        "contentKey": "47987750-1-6-1",
-        "dataSourceIdentifier": "0fbace7167f23",
-        "type": "Story",
-        "headline": "Which NBA players have the most triple-doubles of all time?",
-        "description": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
-        "lastModified": "2026-12-26T06:09:04Z",
-        "published": "2026-12-26T06:09:04Z",
-        "images": [
-          {
-            "dataSourceIdentifier": "18da29e2ff75a",
-            "id": 47987848,
-            "type": "header",
-            "name": "Russell Westbrook [608x342]",
-            "caption": "Russell Westbrook set the career triple-double record in 2021.",
-            "alt": "Russell Westbrook",
-            "credit": "Scott Audette/NBAE via Getty Images",
-            "height": 342,
-            "width": 608,
-            "url": "https://a.espncdn.com/photo/2026/0220/r1617781_608x342_16-9.jpg"
-          }
-        ],
-        "categories": [
-          {
-            "id": 9577,
-            "type": "league",
-            "uid": "s:40~l:46",
-            "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
-            "description": "NBA",
-            "sportId": 46,
-            "leagueId": 46,
-            "league": {
-              "id": 46,
-              "description": "NBA",
-              "abbreviation": "NBA",
-              "links": {
-                "mobile": {
-                  "leagues": {
-                    "href": "https://www.espn.com/nba/"
-                  }
-                },
-                "web": {
-                  "leagues": {
-                    "href": "https://www.espn.com/nba/"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 128824,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:3112335",
-            "guid": "22f57511-06ae-1587-f01b-33965365ce0d",
-            "description": "Nikola Jokic",
-            "sportId": 46,
-            "athleteId": 3112335,
-            "athlete": {
-              "id": 3112335,
-              "description": "Nikola Jokic",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3112335/nikola-jokic"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3112335/nikola-jokic"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 159574,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:3945274",
-            "guid": "583794eb-0f38-9bbd-3e25-9dd33b7f83b8",
-            "description": "Luka Doncic",
-            "sportId": 46,
-            "athleteId": 3945274,
-            "athlete": {
-              "id": 3945274,
-              "description": "Luka Doncic",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3945274/luka-doncic"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3945274/luka-doncic"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 9385,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:1966",
-            "guid": "1f6592b3-ff53-d321-8dc5-6038d48c1786",
-            "description": "LeBron James",
-            "sportId": 46,
-            "athleteId": 1966,
-            "athlete": {
-              "id": 1966,
-              "description": "LeBron James",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/1966/lebron-james"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/1966/lebron-james"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 66124,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:3992",
-            "guid": "35b0f455-b1df-0986-121d-27d2b6c18122",
-            "description": "James Harden",
-            "sportId": 46,
-            "athleteId": 3992,
-            "athlete": {
-              "id": 3992,
-              "description": "James Harden",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3992/james-harden"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3992/james-harden"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 117636,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:3032977",
-            "guid": "00985054-c4b3-4247-e825-ddf062d457c3",
-            "description": "Giannis Antetokounmpo",
-            "sportId": 46,
-            "athleteId": 3032977,
-            "athlete": {
-              "id": 3032977,
-              "description": "Giannis Antetokounmpo",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3032977/giannis-antetokounmpo"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3032977/giannis-antetokounmpo"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 106466,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:6589",
-            "guid": "de360720-e416-25f2-8a6b-b5ff82616cb1",
-            "description": "Draymond Green",
-            "sportId": 46,
-            "athleteId": 6589,
-            "athlete": {
-              "id": 6589,
-              "description": "Draymond Green",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/6589/draymond-green"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/6589/draymond-green"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 752886,
-            "type": "topic",
-            "guid": "de9705bb-c4dd-3e78-baab-08950b290d46",
-            "description": "seo explainer",
-            "sportId": 0,
-            "topicId": 4265
-          }
-        ],
-        "byline": "Keith Jenkins",
-        "links": {
-          "api": {
-            "self": {
-              "href": "https://content.core.api.espn.com/v1/sports/news/47987750"
-            }
-          },
-          "app": {
-            "sportscenter": {
-              "href": "sportscenter://x-callback-url/showStory?uid=47987750"
-            }
-          },
-          "mobile": {
-            "href": "http://m.espn.go.com/nba/story?storyId=47987750"
-          },
-          "web": {
-            "href": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all"
-          }
-        },
-        "premium": false
       }
     ]
   },
+  "article": {
+    "id": 50877456,
+    "nowId": "1-50877456",
+    "contentKey": "50877456-1-22-1",
+    "dataSourceIdentifier": "a4b93af422f19",
+    "publishedkey": "nba401910191",
+    "type": "Preview",
+    "gameId": "401910191",
+    "headline": "Toronto faces Orlando, looks to end road slide",
+    "description": "Toronto Raptors (12-18, 11th in the Eastern Conference) vs. Orlando Magic (15-14, sixth in the Eastern Conference)",
+    "title": "Toronto faces Orlando, looks to end road slide",
+    "linkText": "Toronto faces Orlando, looks to end road slide",
+    "categorized": "2026-12-25T07:03:36Z",
+    "originallyPosted": "2026-12-25T07:03:35Z",
+    "lastModified": "2026-12-25T07:03:36Z",
+    "published": "2026-12-25T07:03:35Z",
+    "root": "nba",
+    "section": "NBA",
+    "source": "Data Skrive",
+    "images": [],
+    "video": [],
+    "categories": [
+      {
+        "id": 9577,
+        "type": "league",
+        "uid": "s:40~l:46",
+        "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
+        "description": "NBA",
+        "sportId": 46,
+        "leagueId": 46,
+        "league": {
+          "id": 46,
+          "description": "NBA",
+          "abbreviation": "NBA",
+          "links": {
+            "mobile": {
+              "leagues": {
+                "href": "https://www.espn.com/nba/"
+              }
+            },
+            "web": {
+              "leagues": {
+                "href": "https://www.espn.com/nba/"
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": 4309,
+        "type": "team",
+        "uid": "s:40~l:46~t:19",
+        "guid": "74c23102-8c27-c8e6-ec1b-8a8fd4d42554",
+        "description": "Orlando Magic",
+        "sportId": 46,
+        "teamId": 19,
+        "team": {
+          "id": 19,
+          "description": "Orlando Magic",
+          "abbreviation": "ORL",
+          "shortDisplayName": "Magic",
+          "links": {
+            "mobile": {
+              "teams": {
+                "href": "https://www.espn.com/nba/team/_/name/orl/orlando-magic"
+              }
+            },
+            "web": {
+              "teams": {
+                "href": "https://www.espn.com/nba/team/_/name/orl/orlando-magic"
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": 4469,
+        "type": "team",
+        "uid": "s:40~l:46~t:28",
+        "guid": "5a9c33b8-63fd-ff34-a833-925fe89320a6",
+        "description": "Toronto Raptors",
+        "sportId": 46,
+        "teamId": 28,
+        "team": {
+          "id": 28,
+          "description": "Toronto Raptors",
+          "abbreviation": "TOR",
+          "shortDisplayName": "Raptors",
+          "links": {
+            "mobile": {
+              "teams": {
+                "href": "https://www.espn.com/nba/team/_/name/tor/toronto-raptors"
+              }
+            },
+            "web": {
+              "teams": {
+                "href": "https://www.espn.com/nba/team/_/name/tor/toronto-raptors"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "event",
+        "uid": "s:40~l:46~e:401910191",
+        "guid": "d5f916ed-77ea-3ce8-aaf6-80a900f57983",
+        "description": "Toronto Raptors @ Orlando Magic",
+        "eventId": 401910191,
+        "event": {
+          "id": 401910191,
+          "sport": "basketball",
+          "league": "nba",
+          "description": "Toronto Raptors @ Orlando Magic"
+        }
+      }
+    ],
+    "keywords": [
+      "NBA",
+      "Orlando Magic",
+      "Toronto Raptors",
+      "Toronto Raptors @ Orlando Magic"
+    ],
+    "story": "<a href=\"http://www.espn.com/nba/team/_/name/tor/toronto-raptors\">Toronto Raptors</a> (12-18, 11th in the Eastern Conference) vs. <a href=\"http://www.espn.com/nba/team/_/name/orl/orlando-magic\">Orlando Magic</a> (15-14, sixth in the Eastern Conference)\n\n\r\n              Orlando, Florida; Saturday, 7 p.m. EST\n\n\r\n              BOTTOM LINE: Toronto hits the road against Orlando looking to stop its four-game road losing streak.\n\n\r\n              The Magic are 11-11 against Eastern Conference opponents. Orlando is 7-8 in games decided by 10 points or more.\n\n\r\n              The Raptors have gone 8-9 against Eastern Conference opponents. Toronto is 3-0 in games decided by less than 4 points.\n\n\r\n              The Magic average 14.4 made 3-pointers per game this season, 1.8 more made shots on average than the 12.6 per game the Raptors give up. The Raptors average 111.3 points per game, 2.1 more than the 109.2 the Magic give up to opponents.\n\n\r\n              The teams meet for the third time this season. The Magic won 121-114 in the last matchup on Oct. 30. <a href=\"http://www.espn.com/nba/player/_/id/4066320/desmond-bane\">Desmond Bane</a> led the Magic with 28 points, and <a href=\"http://www.espn.com/nba/player/_/id/4433134/scottie-barnes\">Scottie Barnes</a> led the Raptors with 41 points.\n\n\r\n              TOP PERFORMERS: <a href=\"http://www.espn.com/nba/player/_/id/4277847/wendell-carter-jr\">Wendell Carter Jr</a>. is shooting 54.5% and averaging 12.0 points for the Magic. Bane is averaging 21.3 points over the last 10 games.\n\n\r\n              <a href=\"http://www.espn.com/nba/player/_/id/4395625/rj-barrett\">RJ Barrett</a> is averaging 19.3 points, 5.9 rebounds and 4.1 assists for the Raptors. <a href=\"http://www.espn.com/nba/player/_/id/4395724/immanuel-quickley\">Immanuel Quickley</a> is averaging 16.2 points over the last 10 games.\n\n\r\n              LAST 10 GAMES: Magic: 6-4, averaging 112.8 points, 46.2 rebounds, 25.9 assists, 7.4 steals and 4.5 blocks per game while shooting 45.9% from the field. Their opponents have averaged 106.6 points per game.\n\n\r\n              Raptors: 4-6, averaging 108.7 points, 41.0 rebounds, 26.4 assists, 8.7 steals and 3.8 blocks per game while shooting 43.3% from the field. Their opponents have averaged 115.0 points.\n\n\r\n              INJURIES: Magic: <a href=\"http://www.espn.com/nba/player/_/id/4432573/paolo-banchero\">Paolo Banchero</a>: out (ankle), <a href=\"http://www.espn.com/nba/player/_/id/5239561/jase-richardson\">Jase Richardson</a>: day to day (concussion), <a href=\"http://www.espn.com/nba/player/_/id/4348700/goga-bitadze\">Goga Bitadze</a>: out for season (shoulder), <a href=\"http://www.espn.com/nba/player/_/id/4065654/jonathan-isaac\">Jonathan Isaac</a>: out (knee), <a href=\"http://www.espn.com/nba/player/_/id/4566434/franz-wagner\">Franz Wagner</a>: out (ankle), <a href=\"http://www.espn.com/nba/player/_/id/5107251/izaiyah-nelson\">Izaiyah Nelson</a>: out (ankle), <a href=\"http://www.espn.com/nba/player/_/id/5214637/noah-penda\">Noah Penda</a>: out (hamstring).\n\n\r\n              Raptors: <a href=\"http://www.espn.com/nba/player/_/id/6450/kawhi-leonard\">Kawhi Leonard</a>: out (knee), <a href=\"http://www.espn.com/nba/player/_/id/4431893/jamison-battle\">Jamison Battle</a>: day to day (ankle), <a href=\"http://www.espn.com/nba/player/_/id/4431684/trayce-jackson-davis\">Trayce Jackson-Davis</a>: out (ankle), <a href=\"http://www.espn.com/nba/player/_/id/3134908/jakob-poeltl\">Jakob Poeltl</a>: day to day (oblique), Scottie Barnes: out (knee).\n\n\r\n              ------\n\n\r\n              The Associated Press created this story using technology provided by <a href=\"https://www.dataskrive.com/\">Data Skrive</a> and data from <a href=\"https://www.sportradar.com\">Sportradar</a>.",
+    "allowContentReactions": false,
+    "allowSearch": true,
+    "isLiveBlog": false,
+    "links": {
+      "api": {
+        "news": {
+          "href": "https://content.core.api.espn.com/v1/sports/news/50877456"
+        },
+        "self": {
+          "href": "https://content.core.api.espn.com/v1/sports/news/50877456"
+        }
+      },
+      "app": {
+        "sportscenter": {
+          "href": "sportscenter://x-callback-url/showStory?uid=50877456"
+        }
+      },
+      "mobile": {
+        "href": "http://m.espn.go.com/nba/story?storyId=50877456"
+      },
+      "web": {
+        "href": "http://www.espn.com/nba/preview?gameId=401910191"
+      }
+    },
+    "metrics": [
+      {
+        "count": 0,
+        "type": "views"
+      },
+      {
+        "count": 0,
+        "type": "fShares"
+      },
+      {
+        "count": 0,
+        "type": "tweets"
+      },
+      {
+        "count": 0,
+        "type": "comments"
+      },
+      {
+        "count": 0,
+        "type": "emails"
+      },
+      {
+        "count": 0,
+        "type": "votes"
+      },
+      {
+        "count": 0,
+        "type": "popularity"
+      }
+    ],
+    "premium": false
+  },
+  "videos": [],
   "predictor": {
     "header": "Matchup Predictor",
     "homeTeam": {
@@ -6117,7 +6331,7 @@
             "awayTeamOdds": {
               "favorite": false,
               "underdog": true,
-              "moneyLine": 140,
+              "moneyLine": 136,
               "spreadOdds": -105.0,
               "open": {
                 "favorite": false,
@@ -6156,12 +6370,12 @@
                   "american": "-105"
                 },
                 "moneyLine": {
-                  "value": 2.4,
-                  "displayValue": "7/5",
-                  "alternateDisplayValue": "+140",
-                  "decimal": 2.4,
-                  "fraction": "7/5",
-                  "american": "+140"
+                  "value": 2.36,
+                  "displayValue": "34/25",
+                  "alternateDisplayValue": "+136",
+                  "decimal": 2.36,
+                  "fraction": "34/25",
+                  "american": "+136"
                 }
               },
               "team": {
@@ -6171,7 +6385,7 @@
             "homeTeamOdds": {
               "favorite": true,
               "underdog": false,
-              "moneyLine": -167,
+              "moneyLine": -161,
               "spreadOdds": -115.0,
               "open": {
                 "favorite": true,
@@ -6210,12 +6424,12 @@
                   "american": "-115"
                 },
                 "moneyLine": {
-                  "value": 1.59,
-                  "displayValue": "100/167",
-                  "alternateDisplayValue": "-167",
-                  "decimal": 1.59,
-                  "fraction": "100/167",
-                  "american": "-167"
+                  "value": 1.62,
+                  "displayValue": "100/161",
+                  "alternateDisplayValue": "-161",
+                  "decimal": 1.62,
+                  "fraction": "100/161",
+                  "american": "-161"
                 }
               },
               "team": {
@@ -6224,20 +6438,20 @@
             },
             "current": {
               "over": {
-                "value": 1.93,
-                "displayValue": "100/107",
-                "alternateDisplayValue": "-107",
-                "decimal": 1.93,
-                "fraction": "100/107",
-                "american": "-107"
+                "value": 1.95,
+                "displayValue": "20/21",
+                "alternateDisplayValue": "-105",
+                "decimal": 1.95,
+                "fraction": "20/21",
+                "american": "-105"
               },
               "under": {
-                "value": 1.88,
-                "displayValue": "100/113",
-                "alternateDisplayValue": "-113",
-                "decimal": 1.88,
-                "fraction": "100/113",
-                "american": "-113"
+                "value": 1.86,
+                "displayValue": "20/23",
+                "alternateDisplayValue": "-115",
+                "decimal": 1.86,
+                "fraction": "20/23",
+                "american": "-115"
               },
               "total": {
                 "alternateDisplayValue": "216.5",
@@ -6724,187 +6938,13 @@
       ]
     }
   },
-  "article": {
-    "id": 50877456,
-    "nowId": "1-50877456",
-    "contentKey": "50877456-1-22-1",
-    "dataSourceIdentifier": "a4b93af422f19",
-    "publishedkey": "nba401910191",
-    "type": "Preview",
-    "gameId": "401910191",
-    "headline": "Toronto faces Orlando, looks to end road slide",
-    "description": "Toronto Raptors (12-18, 11th in the Eastern Conference) vs. Orlando Magic (15-14, sixth in the Eastern Conference)",
-    "title": "Toronto faces Orlando, looks to end road slide",
-    "linkText": "Toronto faces Orlando, looks to end road slide",
-    "categorized": "2026-12-25T07:03:36Z",
-    "originallyPosted": "2026-12-25T07:03:35Z",
-    "lastModified": "2026-12-25T07:03:36Z",
-    "published": "2026-12-25T07:03:35Z",
-    "root": "nba",
-    "section": "NBA",
-    "source": "Data Skrive",
-    "images": [],
-    "video": [],
-    "categories": [
-      {
-        "id": 9577,
-        "type": "league",
-        "uid": "s:40~l:46",
-        "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
-        "description": "NBA",
-        "sportId": 46,
-        "leagueId": 46,
-        "league": {
-          "id": 46,
-          "description": "NBA",
-          "abbreviation": "NBA",
-          "links": {
-            "mobile": {
-              "leagues": {
-                "href": "https://www.espn.com/nba/"
-              }
-            },
-            "web": {
-              "leagues": {
-                "href": "https://www.espn.com/nba/"
-              }
-            }
-          }
-        }
-      },
-      {
-        "id": 4309,
-        "type": "team",
-        "uid": "s:40~l:46~t:19",
-        "guid": "74c23102-8c27-c8e6-ec1b-8a8fd4d42554",
-        "description": "Orlando Magic",
-        "sportId": 46,
-        "teamId": 19,
-        "team": {
-          "id": 19,
-          "description": "Orlando Magic",
-          "abbreviation": "ORL",
-          "shortDisplayName": "Magic",
-          "links": {
-            "mobile": {
-              "teams": {
-                "href": "https://www.espn.com/nba/team/_/name/orl/orlando-magic"
-              }
-            },
-            "web": {
-              "teams": {
-                "href": "https://www.espn.com/nba/team/_/name/orl/orlando-magic"
-              }
-            }
-          }
-        }
-      },
-      {
-        "id": 4469,
-        "type": "team",
-        "uid": "s:40~l:46~t:28",
-        "guid": "5a9c33b8-63fd-ff34-a833-925fe89320a6",
-        "description": "Toronto Raptors",
-        "sportId": 46,
-        "teamId": 28,
-        "team": {
-          "id": 28,
-          "description": "Toronto Raptors",
-          "abbreviation": "TOR",
-          "shortDisplayName": "Raptors",
-          "links": {
-            "mobile": {
-              "teams": {
-                "href": "https://www.espn.com/nba/team/_/name/tor/toronto-raptors"
-              }
-            },
-            "web": {
-              "teams": {
-                "href": "https://www.espn.com/nba/team/_/name/tor/toronto-raptors"
-              }
-            }
-          }
-        }
-      },
-      {
-        "type": "event",
-        "uid": "s:40~l:46~e:401910191",
-        "guid": "d5f916ed-77ea-3ce8-aaf6-80a900f57983",
-        "description": "Toronto Raptors @ Orlando Magic",
-        "eventId": 401910191,
-        "event": {
-          "id": 401910191,
-          "sport": "basketball",
-          "league": "nba",
-          "description": "Toronto Raptors @ Orlando Magic"
-        }
-      }
-    ],
-    "keywords": [
-      "NBA",
-      "Orlando Magic",
-      "Toronto Raptors",
-      "Toronto Raptors @ Orlando Magic"
-    ],
-    "story": "<a href=\"http://www.espn.com/nba/team/_/name/tor/toronto-raptors\">Toronto Raptors</a> (12-18, 11th in the Eastern Conference) vs. <a href=\"http://www.espn.com/nba/team/_/name/orl/orlando-magic\">Orlando Magic</a> (15-14, sixth in the Eastern Conference)\n\n\r\n              Orlando, Florida; Saturday, 7 p.m. EST\n\n\r\n              BOTTOM LINE: Toronto hits the road against Orlando looking to stop its four-game road losing streak.\n\n\r\n              The Magic are 11-11 against Eastern Conference opponents. Orlando is 7-8 in games decided by 10 points or more.\n\n\r\n              The Raptors have gone 8-9 against Eastern Conference opponents. Toronto is 3-0 in games decided by less than 4 points.\n\n\r\n              The Magic average 14.4 made 3-pointers per game this season, 1.8 more made shots on average than the 12.6 per game the Raptors give up. The Raptors average 111.3 points per game, 2.1 more than the 109.2 the Magic give up to opponents.\n\n\r\n              The teams meet for the third time this season. The Magic won 121-114 in the last matchup on Oct. 30. <a href=\"http://www.espn.com/nba/player/_/id/4066320/desmond-bane\">Desmond Bane</a> led the Magic with 28 points, and <a href=\"http://www.espn.com/nba/player/_/id/4433134/scottie-barnes\">Scottie Barnes</a> led the Raptors with 41 points.\n\n\r\n              TOP PERFORMERS: <a href=\"http://www.espn.com/nba/player/_/id/4277847/wendell-carter-jr\">Wendell Carter Jr</a>. is shooting 54.5% and averaging 12.0 points for the Magic. Bane is averaging 21.3 points over the last 10 games.\n\n\r\n              <a href=\"http://www.espn.com/nba/player/_/id/4395625/rj-barrett\">RJ Barrett</a> is averaging 19.3 points, 5.9 rebounds and 4.1 assists for the Raptors. <a href=\"http://www.espn.com/nba/player/_/id/4395724/immanuel-quickley\">Immanuel Quickley</a> is averaging 16.2 points over the last 10 games.\n\n\r\n              LAST 10 GAMES: Magic: 6-4, averaging 112.8 points, 46.2 rebounds, 25.9 assists, 7.4 steals and 4.5 blocks per game while shooting 45.9% from the field. Their opponents have averaged 106.6 points per game.\n\n\r\n              Raptors: 4-6, averaging 108.7 points, 41.0 rebounds, 26.4 assists, 8.7 steals and 3.8 blocks per game while shooting 43.3% from the field. Their opponents have averaged 115.0 points.\n\n\r\n              INJURIES: Magic: <a href=\"http://www.espn.com/nba/player/_/id/4432573/paolo-banchero\">Paolo Banchero</a>: out (ankle), <a href=\"http://www.espn.com/nba/player/_/id/5239561/jase-richardson\">Jase Richardson</a>: day to day (concussion), <a href=\"http://www.espn.com/nba/player/_/id/4348700/goga-bitadze\">Goga Bitadze</a>: out for season (shoulder), <a href=\"http://www.espn.com/nba/player/_/id/4065654/jonathan-isaac\">Jonathan Isaac</a>: out (knee), <a href=\"http://www.espn.com/nba/player/_/id/4566434/franz-wagner\">Franz Wagner</a>: out (ankle), <a href=\"http://www.espn.com/nba/player/_/id/5107251/izaiyah-nelson\">Izaiyah Nelson</a>: out (ankle), <a href=\"http://www.espn.com/nba/player/_/id/5214637/noah-penda\">Noah Penda</a>: out (hamstring).\n\n\r\n              Raptors: <a href=\"http://www.espn.com/nba/player/_/id/6450/kawhi-leonard\">Kawhi Leonard</a>: out (knee), <a href=\"http://www.espn.com/nba/player/_/id/4431893/jamison-battle\">Jamison Battle</a>: day to day (ankle), <a href=\"http://www.espn.com/nba/player/_/id/4431684/trayce-jackson-davis\">Trayce Jackson-Davis</a>: out (ankle), <a href=\"http://www.espn.com/nba/player/_/id/3134908/jakob-poeltl\">Jakob Poeltl</a>: day to day (oblique), Scottie Barnes: out (knee).\n\n\r\n              ------\n\n\r\n              The Associated Press created this story using technology provided by <a href=\"https://www.dataskrive.com/\">Data Skrive</a> and data from <a href=\"https://www.sportradar.com\">Sportradar</a>.",
-    "allowContentReactions": false,
-    "allowSearch": true,
-    "isLiveBlog": false,
-    "links": {
-      "api": {
-        "news": {
-          "href": "https://content.core.api.espn.com/v1/sports/news/50877456"
-        },
-        "self": {
-          "href": "https://content.core.api.espn.com/v1/sports/news/50877456"
-        }
-      },
-      "app": {
-        "sportscenter": {
-          "href": "sportscenter://x-callback-url/showStory?uid=50877456"
-        }
-      },
-      "mobile": {
-        "href": "http://m.espn.go.com/nba/story?storyId=50877456"
-      },
-      "web": {
-        "href": "http://www.espn.com/nba/preview?gameId=401910191"
-      }
-    },
-    "metrics": [
-      {
-        "count": 0,
-        "type": "views"
-      },
-      {
-        "count": 0,
-        "type": "fShares"
-      },
-      {
-        "count": 0,
-        "type": "tweets"
-      },
-      {
-        "count": 0,
-        "type": "comments"
-      },
-      {
-        "count": 0,
-        "type": "emails"
-      },
-      {
-        "count": 0,
-        "type": "votes"
-      },
-      {
-        "count": 0,
-        "type": "popularity"
-      }
-    ],
-    "premium": false
-  },
-  "videos": [],
   "wallclockAvailable": false,
+  "meta": {
+    "gp_topic": "gp-basketball-nba-401910191",
+    "gameSwitcherEnabled": true,
+    "picker_topic": "picker-basketball-nba",
+    "gameState": "pre"
+  },
   "ticketsInfo": {
     "tickets": [
       {
@@ -6918,77 +6958,77 @@
         "type": "team"
       },
       {
-        "ticketName": "12/26 vs Raptors 1224 tickets left",
+        "ticketName": "12/26 vs Raptors 1493 tickets left",
         "ticketLink": "https://www.vividseats.com/orlando-magic-tickets-kia-center-12-26-2026/production/7431090?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "12/27 vs Bucks 1556 tickets left",
+        "ticketName": "12/27 vs Bucks 1477 tickets left",
         "ticketLink": "https://www.vividseats.com/orlando-magic-tickets-kia-center-12-27-2026/production/7433241?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "12/29 @ Hornets 2020 tickets left",
+        "ticketName": "12/29 @ Hornets 2027 tickets left",
         "ticketLink": "https://www.vividseats.com/charlotte-hornets-tickets-spectrum-center-12-29-2026/production/7431860?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "12/31 @ Pacers 1745 tickets left",
+        "ticketName": "12/31 @ Pacers 1710 tickets left",
         "ticketLink": "https://www.vividseats.com/indiana-pacers-tickets-gainbridge-fieldhouse-12-31-2026/production/7432536?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/1 @ Pistons 2845 tickets left",
+        "ticketName": "1/1 @ Pistons 2811 tickets left",
         "ticketLink": "https://www.vividseats.com/detroit-pistons-tickets-little-caesars-arena-1-1-2027/production/7432226?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/3 vs Grizzlies 2069 tickets left",
+        "ticketName": "1/3 vs Grizzlies 2061 tickets left",
         "ticketLink": "https://www.vividseats.com/orlando-magic-tickets-kia-center-1-3-2027/production/7431802?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/5 vs Clippers 2264 tickets left",
+        "ticketName": "1/5 vs Clippers 2276 tickets left",
         "ticketLink": "https://www.vividseats.com/orlando-magic-tickets-kia-center-1-5-2027/production/7432326?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/7 vs Cavaliers 2499 tickets left",
+        "ticketName": "1/7 vs Cavaliers 2518 tickets left",
         "ticketLink": "https://www.vividseats.com/orlando-magic-tickets-kia-center-1-7-2027/production/7431178?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/8 @ Pelicans 1086 tickets left",
+        "ticketName": "1/8 @ Pelicans 1081 tickets left",
         "ticketLink": "https://www.vividseats.com/new-orleans-pelicans-tickets-smoothie-king-center-1-8-2027/production/7430954?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/10 vs Thunder 2492 tickets left",
+        "ticketName": "1/10 vs Thunder 2507 tickets left",
         "ticketLink": "https://www.vividseats.com/orlando-magic-tickets-kia-center-1-10-2027/production/7431138?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/12 @ Trail Blazers 2032 tickets left",
+        "ticketName": "1/12 @ Trail Blazers 2054 tickets left",
         "ticketLink": "https://www.vividseats.com/portland-trail-blazers-tickets-moda-center-1-12-2027/production/7432541?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/14 @ Lakers 2777 tickets left",
+        "ticketName": "1/14 @ Lakers 2769 tickets left",
         "ticketLink": "https://www.vividseats.com/los-angeles-lakers-tickets-cryptocom-arena-1-14-2027/production/7432382?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/15 @ Clippers 1661 tickets left",
+        "ticketName": "1/15 @ Clippers 1665 tickets left",
         "ticketLink": "https://www.vividseats.com/la-clippers-tickets-intuit-dome-1-15-2027/production/7432334?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/17 @ Nuggets 3918 tickets left",
+        "ticketName": "1/17 @ Nuggets 3925 tickets left",
         "ticketLink": "https://www.vividseats.com/denver-nuggets-tickets-ball-arena-1-17-2027/production/7432230?wsUser=717",
         "type": "event"
       },
       {
-        "ticketName": "1/19 vs Warriors 2115 tickets left",
+        "ticketName": "1/19 vs Warriors 2144 tickets left",
         "ticketLink": "https://www.vividseats.com/orlando-magic-tickets-kia-center-1-19-2027/production/7431281?wsUser=717",
         "type": "event"
       }
@@ -6997,7 +7037,7 @@
       "opponentTeamName": "Raptors",
       "currentTeamName": "Magic",
       "venueName": "Kia Center",
-      "summary": "Tickets as low as $45",
+      "summary": "Tickets as low as $47",
       "date": "2026-12-27T00:00Z",
       "dateDay": "Sat",
       "homeAway": "home",
@@ -7007,12 +7047,6 @@
       "teamLink": "https://www.vividseats.com/orlando-magic-tickets--sports-nba-basketball/performer/636?wsUser=717",
       "timeValid": true
     }
-  },
-  "meta": {
-    "gp_topic": "gp-basketball-nba-401910191",
-    "gameSwitcherEnabled": true,
-    "picker_topic": "picker-basketball-nba",
-    "gameState": "pre"
   },
   "standings": {
     "fullViewLink": {
