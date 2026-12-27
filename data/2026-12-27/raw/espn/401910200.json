@@ -907,8 +907,6 @@
           "homeShootoutScore": "0",
           "awayShootoutScore": "0",
           "gameResult": "L",
-          "leagueName": "National Basketball Association",
-          "leagueAbbreviation": "NBA",
           "opponent": {
             "id": "2",
             "uid": "s:40~l:46~t:2",
@@ -973,7 +971,9 @@
               }
             ]
           },
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+          "leagueName": "National Basketball Association",
+          "leagueAbbreviation": "NBA"
         },
         {
           "id": "401910152",
@@ -1083,6 +1083,8 @@
           "homeShootoutScore": "0",
           "awayShootoutScore": "0",
           "gameResult": "W",
+          "leagueName": "National Basketball Association",
+          "leagueAbbreviation": "NBA",
           "opponent": {
             "id": "18",
             "uid": "s:40~l:46~t:18",
@@ -1147,9 +1149,7 @@
               }
             ]
           },
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-          "leagueName": "National Basketball Association",
-          "leagueAbbreviation": "NBA"
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png"
         },
         {
           "id": "401910189",
@@ -1171,8 +1171,6 @@
           "homeShootoutScore": "0",
           "awayShootoutScore": "0",
           "gameResult": "L",
-          "leagueName": "National Basketball Association",
-          "leagueAbbreviation": "NBA",
           "opponent": {
             "id": "11",
             "uid": "s:40~l:46~t:11",
@@ -1237,7 +1235,9 @@
               }
             ]
           },
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+          "leagueName": "National Basketball Association",
+          "leagueAbbreviation": "NBA"
         }
       ]
     }
@@ -2856,8 +2856,8 @@
       },
       "injuries": [
         {
-          "status": "Day-To-Day",
-          "date": "2026-12-27T15:15Z",
+          "status": "Out",
+          "date": "2026-12-27T18:06Z",
           "athlete": {
             "id": "3102530",
             "uid": "s:40~l:46~a:3102530",
@@ -2895,21 +2895,21 @@
             }
           },
           "type": {
-            "id": "6",
-            "name": "INJURY_STATUS_DAYTODAY",
-            "description": "day-to-day",
-            "abbreviation": "DD"
+            "id": "4",
+            "name": "INJURY_STATUS_OUT",
+            "description": "out",
+            "abbreviation": "O"
           },
           "details": {
             "fantasyStatus": {
-              "description": "GTD",
-              "abbreviation": "GTD",
-              "displayDescription": "GTD"
+              "description": "OUT",
+              "abbreviation": "OUT",
+              "displayDescription": "Out"
             },
             "type": "Foot",
             "location": "Leg",
             "side": "Right",
-            "returnDate": "2026-12-27"
+            "returnDate": "2026-12-30"
           }
         },
         {
@@ -3081,16 +3081,16 @@
           }
         ]
       },
-      "details": "UTAH -2.5",
-      "overUnder": 236.5,
-      "spread": 2.5,
-      "overOdds": -109.0,
-      "underOdds": -111.0,
+      "details": "UTAH -3.5",
+      "overUnder": 234.5,
+      "spread": 3.5,
+      "overOdds": -113.0,
+      "underOdds": -107.0,
       "awayTeamOdds": {
         "favorite": true,
         "underdog": false,
-        "moneyLine": -142,
-        "spreadOdds": -112.0,
+        "moneyLine": -147,
+        "spreadOdds": -103.0,
         "team": {
           "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/seasons/2027/teams/26?lang=en&region=us"
         },
@@ -3100,8 +3100,8 @@
       "homeTeamOdds": {
         "favorite": false,
         "underdog": true,
-        "moneyLine": 120,
-        "spreadOdds": -108.0,
+        "moneyLine": 124,
+        "spreadOdds": -118.0,
         "team": {
           "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/seasons/2027/teams/23?lang=en&region=us"
         },
@@ -3164,7 +3164,7 @@
             "desktop",
             "bets"
           ],
-          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0HC87813458P250_1",
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0HC87813458P350_1",
           "text": "Home Point Spread",
           "shortText": "Home Point Spread",
           "isExternal": true,
@@ -3177,7 +3177,7 @@
               "gameId": 401910200,
               "betSide": "none",
               "betType": "straight",
-              "betDetails": "Spread:SAC+2.5"
+              "betDetails": "Spread:SAC+3.5"
             }
           }
         },
@@ -3188,7 +3188,7 @@
             "desktop",
             "bets"
           ],
-          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0HC87813458N250_3",
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0HC87813458N350_3",
           "text": "Away Point Spread",
           "shortText": "Away Point Spread",
           "isExternal": true,
@@ -3201,7 +3201,7 @@
               "gameId": 401910200,
               "betSide": "none",
               "betType": "straight",
-              "betDetails": "Spread:UTAH-2.5"
+              "betDetails": "Spread:UTAH-3.5"
             }
           }
         },
@@ -3212,7 +3212,7 @@
             "desktop",
             "bets"
           ],
-          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0OU87813458O23650_1",
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0OU87813458O23450_1",
           "text": "Over Odds",
           "shortText": "Over Odds",
           "isExternal": true,
@@ -3225,7 +3225,7 @@
               "gameId": 401910200,
               "betSide": "over",
               "betType": "straight",
-              "betDetails": "Over:236.5"
+              "betDetails": "Over:234.5"
             }
           }
         },
@@ -3236,7 +3236,7 @@
             "desktop",
             "bets"
           ],
-          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0OU87813458U23650_3",
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0OU87813458U23450_3",
           "text": "Under Odds",
           "shortText": "Under Odds",
           "isExternal": true,
@@ -3249,7 +3249,7 @@
               "gameId": 401910200,
               "betSide": "under",
               "betType": "straight",
-              "betDetails": "Under:236.5"
+              "betDetails": "Under:234.5"
             }
           }
         },
@@ -3272,7 +3272,7 @@
         "shortDisplayName": "ML",
         "home": {
           "close": {
-            "odds": "+120",
+            "odds": "+124",
             "link": {
               "language": "en-US",
               "rel": [
@@ -3304,7 +3304,7 @@
         },
         "away": {
           "close": {
-            "odds": "-142",
+            "odds": "-147",
             "link": {
               "language": "en-US",
               "rel": [
@@ -3340,8 +3340,8 @@
         "shortDisplayName": "Spread",
         "home": {
           "close": {
-            "line": "+2.5",
-            "odds": "-108",
+            "line": "+3.5",
+            "odds": "-118",
             "link": {
               "language": "en-US",
               "rel": [
@@ -3349,7 +3349,7 @@
                 "desktop",
                 "bets"
               ],
-              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0HC87813458P250_1",
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0HC87813458P350_1",
               "text": "Home Point Spread",
               "shortText": "Home Point Spread",
               "isExternal": true,
@@ -3362,7 +3362,7 @@
                   "gameId": 401910200,
                   "betSide": "none",
                   "betType": "straight",
-                  "betDetails": "Spread:SAC+2.5"
+                  "betDetails": "Spread:SAC+3.5"
                 }
               }
             }
@@ -3374,8 +3374,8 @@
         },
         "away": {
           "close": {
-            "line": "-2.5",
-            "odds": "-112",
+            "line": "-3.5",
+            "odds": "-103",
             "link": {
               "language": "en-US",
               "rel": [
@@ -3383,7 +3383,7 @@
                 "desktop",
                 "bets"
               ],
-              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0HC87813458N250_3",
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0HC87813458N350_3",
               "text": "Away Point Spread",
               "shortText": "Away Point Spread",
               "isExternal": true,
@@ -3396,7 +3396,7 @@
                   "gameId": 401910200,
                   "betSide": "none",
                   "betType": "straight",
-                  "betDetails": "Spread:UTAH-2.5"
+                  "betDetails": "Spread:UTAH-3.5"
                 }
               }
             }
@@ -3412,8 +3412,8 @@
         "shortDisplayName": "Total",
         "over": {
           "close": {
-            "line": "o236.5",
-            "odds": "-109",
+            "line": "o234.5",
+            "odds": "-113",
             "link": {
               "language": "en-US",
               "rel": [
@@ -3421,7 +3421,7 @@
                 "desktop",
                 "bets"
               ],
-              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0OU87813458O23650_1",
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0OU87813458O23450_1",
               "text": "Over Odds",
               "shortText": "Over Odds",
               "isExternal": true,
@@ -3434,7 +3434,7 @@
                   "gameId": 401910200,
                   "betSide": "over",
                   "betType": "straight",
-                  "betDetails": "Over:236.5"
+                  "betDetails": "Over:234.5"
                 }
               }
             }
@@ -3446,8 +3446,8 @@
         },
         "under": {
           "close": {
-            "line": "u236.5",
-            "odds": "-111",
+            "line": "u234.5",
+            "odds": "-107",
             "link": {
               "language": "en-US",
               "rel": [
@@ -3455,7 +3455,7 @@
                 "desktop",
                 "bets"
               ],
-              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0OU87813458U23650_3",
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35250067%3Foutcomes%3D0OU87813458U23450_3",
               "text": "Under Odds",
               "shortText": "Under Odds",
               "isExternal": true,
@@ -3468,7 +3468,7 @@
                   "gameId": 401910200,
                   "betSide": "under",
                   "betType": "straight",
-                  "betDetails": "Under:236.5"
+                  "betDetails": "Under:234.5"
                 }
               }
             }
@@ -3644,6 +3644,7 @@
       "records": []
     }
   ],
+  "winprobability": [],
   "predictor": {
     "header": "Matchup Predictor",
     "homeTeam": {
@@ -3673,6 +3674,156 @@
       "isPremium": false
     },
     "articles": [
+      {
+        "id": 50892707,
+        "nowId": "1-50892707",
+        "contentKey": "50892707-1-5-1",
+        "dataSourceIdentifier": "e538ad7e02e7f",
+        "type": "HeadlineNews",
+        "headline": "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
+        "description": "The Spurs have ruled out Victor Wembanyama against the Hawks due to a sprained left ankle suffered Christmas Day against the Knicks.",
+        "lastModified": "2026-12-27T19:10:23Z",
+        "published": "2026-12-27T19:10:23Z",
+        "images": [
+          {
+            "dataSourceIdentifier": "cf3aa519fd9ee",
+            "id": 50879058,
+            "type": "header",
+            "name": "San Antonio Spurs forward Victor Wembanyama (1) rebounds during the first quarter against the New York Knicks photodesk [1296x729]",
+            "credit": "Vincent Carchietta/Imagn Images",
+            "height": 729,
+            "width": 1296,
+            "url": "https://a.espncdn.com/photo/2026/1225/r1764112_1296x729_16-9.jpg"
+          },
+          {
+            "type": "Media",
+            "name": "Wemby gets a 41-point double-double on Christmas vs. the Knicks",
+            "caption": "Wemby gets a 41-point double-double on Christmas vs. the Knicks",
+            "height": 324,
+            "width": 576,
+            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/d9b78e41ffde47fba58ab22e367733c8907/d9b78e41ffde47fba58ab22e367733c8907.jpg"
+          }
+        ],
+        "categories": [
+          {
+            "id": 603357,
+            "type": "athlete",
+            "uid": "s:40~l:46~a:5104157",
+            "guid": "0e8844b2-d923-3926-82d2-f19a29d69490",
+            "description": "Victor Wembanyama",
+            "sportId": 46,
+            "athleteId": 5104157,
+            "athlete": {
+              "id": 5104157,
+              "description": "Victor Wembanyama",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/5104157/victor-wembanyama"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/nba/player/_/id/5104157/victor-wembanyama"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4548,
+            "type": "team",
+            "uid": "s:40~l:46~t:24",
+            "guid": "8aef8547-32f5-0943-a1de-e734567674cc",
+            "description": "San Antonio Spurs",
+            "sportId": 46,
+            "teamId": 24,
+            "team": {
+              "id": 24,
+              "description": "San Antonio Spurs",
+              "abbreviation": "SA",
+              "shortDisplayName": "Spurs",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/sa/san-antonio-spurs"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/sa/san-antonio-spurs"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 9577,
+            "type": "league",
+            "uid": "s:40~l:46",
+            "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
+            "description": "NBA",
+            "sportId": 46,
+            "leagueId": 46,
+            "league": {
+              "id": 46,
+              "description": "NBA",
+              "abbreviation": "NBA",
+              "links": {
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/nba/"
+                  }
+                },
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/nba/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 409224,
+            "type": "topic",
+            "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+            "description": "news",
+            "sportId": 0,
+            "topicId": 781
+          },
+          {
+            "id": 701625,
+            "type": "contributor",
+            "guid": "59e56689-5313-381e-bc03-00fcae3aa714",
+            "description": "Michael C. Wright",
+            "slug": "michael-c.-wright",
+            "contributor": {
+              "id": 2126,
+              "description": "Michael C. Wright"
+            }
+          }
+        ],
+        "byline": "Michael C. Wright",
+        "links": {
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/sports/news/50892707"
+            }
+          },
+          "app": {
+            "sportscenter": {
+              "href": "sportscenter://x-callback-url/showStory?uid=50892707"
+            }
+          },
+          "mobile": {
+            "href": "http://m.espn.go.com/nba/story?storyId=50892707"
+          },
+          "web": {
+            "href": "https://www.espn.com/nba/story/_/id/50892707/spurs-holding-victor-wembanyama-due-sprained-ankle"
+          }
+        },
+        "premium": false
+      },
       {
         "id": 50890572,
         "nowId": "1-50890572",
@@ -4818,227 +4969,292 @@
           }
         },
         "premium": false
-      },
-      {
-        "id": 50889838,
-        "nowId": "1-50889838",
-        "contentKey": "50889838-1-22-1",
-        "dataSourceIdentifier": "3008beb87dec5",
-        "type": "Preview",
-        "headline": "Cleveland takes on Washington, seeks 4th straight victory",
-        "description": "Washington Wizards (12-20, 14th in the Eastern Conference) vs. Cleveland Cavaliers (14-17, eighth in the Eastern Conference)",
-        "lastModified": "2026-12-27T07:04:34Z",
-        "published": "2026-12-27T07:04:34Z",
-        "images": [
-          {
-            "type": "stitcher",
-            "name": "espn.applewatch.awayhome.1",
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910196.png?templateId=espn.applewatch.awayhome.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.applewatch.homeaway.1",
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910196.png?templateId=espn.applewatch.homeaway.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.awayhome.16x9.1",
-            "ratio": "16x9",
-            "height": 173,
-            "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910196.png?templateId=espn.all.awayhome.16x9.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.homeaway.16x9.1",
-            "ratio": "16x9",
-            "height": 173,
-            "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910196.png?templateId=espn.all.homeaway.16x9.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.awayhome.1x1.1",
-            "ratio": "1x1",
-            "height": 308,
-            "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910196.png?templateId=espn.all.awayhome.1x1.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.homeaway.1x1.1",
-            "ratio": "1x1",
-            "height": 308,
-            "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910196.png?templateId=espn.all.homeaway.1x1.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.awayhome.5x2.1",
-            "ratio": "5x2",
-            "height": 124,
-            "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910196.png?templateId=espn.all.awayhome.5x2.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.homeaway.5x2.1",
-            "ratio": "5x2",
-            "height": 124,
-            "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910196.png?templateId=espn.all.homeaway.5x2.1"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.awayhome.16x9.2",
-            "ratio": "16x9",
-            "height": 353,
-            "width": 628,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910196.png?templateId=espn.all.awayhome.16x9.2"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.homeaway.16x9.2",
-            "ratio": "16x9",
-            "height": 353,
-            "width": 628,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910196.png?templateId=espn.all.homeaway.16x9.2"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.awayhome.5x2.2",
-            "ratio": "5x2",
-            "height": 251,
-            "width": 628,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910196.png?templateId=espn.all.awayhome.5x2.2"
-          },
-          {
-            "type": "stitcher",
-            "name": "espn.all.homeaway.5x2.2",
-            "ratio": "5x2",
-            "height": 251,
-            "width": 628,
-            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910196.png?templateId=espn.all.homeaway.5x2.2"
-          }
-        ],
-        "categories": [
-          {
-            "id": 9577,
-            "type": "league",
-            "uid": "s:40~l:46",
-            "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
-            "description": "NBA",
-            "sportId": 46,
-            "leagueId": 46,
-            "league": {
-              "id": 46,
-              "description": "NBA",
-              "abbreviation": "NBA",
-              "links": {
-                "mobile": {
-                  "leagues": {
-                    "href": "https://www.espn.com/nba/"
-                  }
-                },
-                "web": {
-                  "leagues": {
-                    "href": "https://www.espn.com/nba/"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 4408,
-            "type": "team",
-            "uid": "s:40~l:46~t:5",
-            "guid": "ec79ad1f-e6d2-7762-a2db-7fe97d35126b",
-            "description": "Cleveland Cavaliers",
-            "sportId": 46,
-            "teamId": 5,
-            "team": {
-              "id": 5,
-              "description": "Cleveland Cavaliers",
-              "abbreviation": "CLE",
-              "shortDisplayName": "Cavaliers",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/cle/cleveland-cavaliers"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/cle/cleveland-cavaliers"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 4339,
-            "type": "team",
-            "uid": "s:40~l:46~t:27",
-            "guid": "64d73af6-b8ec-e213-87e8-a4eab3a692e7",
-            "description": "Washington Wizards",
-            "sportId": 46,
-            "teamId": 27,
-            "team": {
-              "id": 27,
-              "description": "Washington Wizards",
-              "abbreviation": "WSH",
-              "shortDisplayName": "Wizards",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/wsh/washington-wizards"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/wsh/washington-wizards"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "type": "event",
-            "uid": "s:40~l:46~e:401910196",
-            "guid": "307d737b-3c80-355f-88d0-eca18575e7da",
-            "description": "Washington Wizards @ Cleveland Cavaliers",
-            "eventId": 401910196,
-            "event": {
-              "id": 401910196,
-              "sport": "basketball",
-              "league": "nba",
-              "description": "Washington Wizards @ Cleveland Cavaliers"
-            }
-          }
-        ],
-        "links": {
-          "api": {
-            "self": {
-              "href": "https://content.core.api.espn.com/v1/sports/news/50889838"
-            }
-          },
-          "app": {
-            "sportscenter": {
-              "href": "sportscenter://x-callback-url/showStory?uid=50889838"
-            }
-          },
-          "mobile": {
-            "href": "http://m.espn.go.com/nba/story?storyId=50889838"
-          },
-          "web": {
-            "href": "http://www.espn.com/nba/preview?gameId=401910196"
-          }
-        },
-        "premium": false
       }
     ]
   },
-  "winprobability": [],
+  "ticketsInfo": {
+    "tickets": [
+      {
+        "ticketName": "All NBA Tickets",
+        "ticketLink": "https://www.vividseats.com/nba-basketball/?wsUser=717",
+        "type": "league"
+      },
+      {
+        "ticketName": "All Kings Tickets",
+        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets--sports-nba-basketball/performer/748?wsUser=717",
+        "type": "team"
+      },
+      {
+        "ticketName": "12/27 vs Jazz 192 tickets left",
+        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-12-27-2026/production/7431607?wsUser=717",
+        "type": "event"
+      },
+      {
+        "ticketName": "12/29 vs 76ers 1057 tickets left",
+        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-12-29-2026/production/7431609?wsUser=717",
+        "type": "event"
+      },
+      {
+        "ticketName": "12/31 vs Nets 868 tickets left",
+        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-12-31-2026/production/7431611?wsUser=717",
+        "type": "event"
+      },
+      {
+        "ticketName": "1/2 @ Suns 2484 tickets left",
+        "ticketLink": "https://www.vividseats.com/phoenix-suns-tickets-mortgage-matchup-center-1-2-2027/production/7431576?wsUser=717",
+        "type": "event"
+      },
+      {
+        "ticketName": "1/3 @ Thunder 918 tickets left",
+        "ticketLink": "https://www.vividseats.com/oklahoma-city-thunder-tickets-paycom-center-1-3-2027/production/7431132?wsUser=717",
+        "type": "event"
+      },
+      {
+        "ticketName": "1/5 vs Pistons 1206 tickets left",
+        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-1-5-2027/production/7431613?wsUser=717",
+        "type": "event"
+      },
+      {
+        "ticketName": "1/7 vs Bulls 1292 tickets left",
+        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-1-7-2027/production/7431615?wsUser=717",
+        "type": "event"
+      },
+      {
+        "ticketName": "1/8 vs Knicks 1212 tickets left",
+        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-1-8-2027/production/7431617?wsUser=717",
+        "type": "event"
+      },
+      {
+        "ticketName": "1/10 vs Hornets 1018 tickets left",
+        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-1-10-2027/production/7431619?wsUser=717",
+        "type": "event"
+      },
+      {
+        "ticketName": "1/12 @ Warriors 2755 tickets left",
+        "ticketLink": "https://www.vividseats.com/golden-state-warriors-tickets-chase-center-1-12-2027/production/7431270?wsUser=717",
+        "type": "event"
+      },
+      {
+        "ticketName": "1/14 vs Clippers 1287 tickets left",
+        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-1-14-2027/production/7431621?wsUser=717",
+        "type": "event"
+      },
+      {
+        "ticketName": "1/15 @ Trail Blazers 2009 tickets left",
+        "ticketLink": "https://www.vividseats.com/portland-trail-blazers-tickets-moda-center-1-15-2027/production/7431623?wsUser=717",
+        "type": "event"
+      },
+      {
+        "ticketName": "1/17 @ Jazz 2363 tickets left",
+        "ticketLink": "https://www.vividseats.com/utah-jazz-tickets-delta-center-1-17-2027/production/7431625?wsUser=717",
+        "type": "event"
+      },
+      {
+        "ticketName": "1/19 vs Lakers 1259 tickets left",
+        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-1-19-2027/production/7431627?wsUser=717",
+        "type": "event"
+      },
+      {
+        "ticketName": "1/20 vs Bucks 1133 tickets left",
+        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-1-20-2027/production/7431629?wsUser=717",
+        "type": "event"
+      }
+    ],
+    "seatSituation": {
+      "opponentTeamName": "Jazz",
+      "currentTeamName": "Kings",
+      "venueName": "Golden 1 Center",
+      "summary": "Tickets as low as $41",
+      "date": "2026-12-27T23:00Z",
+      "dateDay": "Sun",
+      "homeAway": "home",
+      "eventLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-12-27-2026/production/7431607?wsUser=717",
+      "venueLink": "https://www.vividseats.com/golden-1-center-tickets/venue/14626?wsUser=717",
+      "genericLink": "https://www.vividseats.com/?wsUser=717",
+      "teamLink": "https://www.vividseats.com/sacramento-kings-tickets--sports-nba-basketball/performer/748?wsUser=717",
+      "timeValid": true
+    }
+  },
+  "article": {
+    "id": 50889840,
+    "nowId": "1-50889840",
+    "contentKey": "50889840-1-22-1",
+    "dataSourceIdentifier": "701b0f5e24840",
+    "publishedkey": "nba401910200",
+    "type": "Preview",
+    "gameId": "401910200",
+    "headline": "Kings face the Jazz on 3-game skid",
+    "description": "Utah Jazz (8-24, 12th in the Western Conference) vs. Sacramento Kings (4-25, 15th in the Western Conference)",
+    "title": "Kings face the Jazz on 3-game skid",
+    "linkText": "Kings face the Jazz on 3-game skid",
+    "categorized": "2026-12-27T07:04:37Z",
+    "originallyPosted": "2026-12-27T07:04:36Z",
+    "lastModified": "2026-12-27T07:04:37Z",
+    "published": "2026-12-27T07:04:36Z",
+    "root": "nba",
+    "section": "NBA",
+    "source": "Data Skrive",
+    "images": [],
+    "video": [],
+    "categories": [
+      {
+        "id": 9577,
+        "type": "league",
+        "uid": "s:40~l:46",
+        "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
+        "description": "NBA",
+        "sportId": 46,
+        "leagueId": 46,
+        "league": {
+          "id": 46,
+          "description": "NBA",
+          "abbreviation": "NBA",
+          "links": {
+            "mobile": {
+              "leagues": {
+                "href": "https://www.espn.com/nba/"
+              }
+            },
+            "web": {
+              "leagues": {
+                "href": "https://www.espn.com/nba/"
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": 4676,
+        "type": "team",
+        "uid": "s:40~l:46~t:23",
+        "guid": "e266c4ea-9af3-1bd8-06fb-fd608fd30e26",
+        "description": "Sacramento Kings",
+        "sportId": 46,
+        "teamId": 23,
+        "team": {
+          "id": 23,
+          "description": "Sacramento Kings",
+          "abbreviation": "SAC",
+          "shortDisplayName": "Kings",
+          "links": {
+            "mobile": {
+              "teams": {
+                "href": "https://www.espn.com/nba/team/_/name/sac/sacramento-kings"
+              }
+            },
+            "web": {
+              "teams": {
+                "href": "https://www.espn.com/nba/team/_/name/sac/sacramento-kings"
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": 4564,
+        "type": "team",
+        "uid": "s:40~l:46~t:26",
+        "guid": "77cea2fb-1388-b7c8-d171-2e72b3aecbfb",
+        "description": "Utah Jazz",
+        "sportId": 46,
+        "teamId": 26,
+        "team": {
+          "id": 26,
+          "description": "Utah Jazz",
+          "abbreviation": "UTAH",
+          "shortDisplayName": "Jazz",
+          "links": {
+            "mobile": {
+              "teams": {
+                "href": "https://www.espn.com/nba/team/_/name/utah/utah-jazz"
+              }
+            },
+            "web": {
+              "teams": {
+                "href": "https://www.espn.com/nba/team/_/name/utah/utah-jazz"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "event",
+        "uid": "s:40~l:46~e:401910200",
+        "guid": "5b7d0cf3-9afb-3ea9-b1bc-e81b43f3bed8",
+        "description": "Utah Jazz @ Sacramento Kings",
+        "eventId": 401910200,
+        "event": {
+          "id": 401910200,
+          "sport": "basketball",
+          "league": "nba",
+          "description": "Utah Jazz @ Sacramento Kings"
+        }
+      }
+    ],
+    "keywords": [
+      "NBA",
+      "Sacramento Kings",
+      "Utah Jazz",
+      "Utah Jazz @ Sacramento Kings"
+    ],
+    "story": "<a href=\"http://www.espn.com/nba/team/_/name/utah/utah-jazz\">Utah Jazz</a> (8-24, 12th in the Western Conference) vs. <a href=\"http://www.espn.com/nba/team/_/name/sac/sacramento-kings\">Sacramento Kings</a> (4-25, 15th in the Western Conference)\n\n\r\n              Sacramento, California; Sunday, 6 p.m. EST\n\n\r\n              LINE: Jazz -2.5; over/under is 233.5\n\n\r\n              BOTTOM LINE: Sacramento enters the matchup with Utah after losing three in a row.\n\n\r\n              The Kings are 3-21 in conference games. Sacramento gives up 118.7 points to opponents and has been outscored by 11.9 points per game.\n\n\r\n              The Jazz have gone 6-18 against Western Conference opponents. Utah has a 4-12 record in games decided by at least 10 points.\n\n\r\n              The Kings average 106.8 points per game, 10.5 fewer points than the 117.3 the Jazz allow. The Jazz average 13.3 made 3-pointers per game this season, 0.2 more makes per game than the Kings give up.\n\n\r\n              TOP PERFORMERS: <a href=\"http://www.espn.com/nba/player/_/id/5142620/darius-acuff-jr\">Darius Acuff Jr</a>. is averaging 24.6 points and 7.3 assists for the Kings. <a href=\"http://www.espn.com/nba/player/_/id/4065732/de'andre-hunter\">De'Andre Hunter</a> is averaging 2.2 made 3-pointers over the last 10 games.\n\n\r\n              <a href=\"http://www.espn.com/nba/player/_/id/4433627/keyonte-george\">Keyonte George</a> is averaging 20.2 points and 7.1 assists for the Jazz. <a href=\"http://www.espn.com/nba/player/_/id/4873138/ace-bailey\">Ace Bailey</a> is averaging 16.6 points over the past 10 games.\n\n\r\n              LAST 10 GAMES: Kings: 2-8, averaging 107.3 points, 42.5 rebounds, 23.1 assists, 8.1 steals and 4.4 blocks per game while shooting 44.8% from the field. Their opponents have averaged 116.9 points per game.\n\n\r\n              Jazz: 3-7, averaging 118.4 points, 40.0 rebounds, 29.0 assists, 8.6 steals and 4.4 blocks per game while shooting 48.4% from the field. Their opponents have averaged 122.8 points.\n\n\r\n              INJURIES: Kings: <a href=\"http://www.espn.com/nba/player/_/id/4395650/leaky-black\">Leaky Black</a>: out (ankle), <a href=\"http://www.espn.com/nba/player/_/id/3907387/ben-simmons\">Ben Simmons</a>: out for season (achilles), <a href=\"http://www.espn.com/nba/player/_/id/4594327/keegan-murray\">Keegan Murray</a>: out (ankle).\n\n\r\n              Jazz: <a href=\"http://www.espn.com/nba/player/_/id/4432811/josh-green\">Josh Green</a>: out (ankle), <a href=\"http://www.espn.com/nba/player/_/id/5041955/darryn-peterson\">Darryn Peterson</a>: out (groin), <a href=\"http://www.espn.com/nba/player/_/id/3102530/jusuf-nurkic\">Jusuf Nurkic</a>: day to day (foot).\n\n\r\n              ------\n\n\r\n              The Associated Press created this story using technology provided by <a href=\"https://www.dataskrive.com/\">Data Skrive</a> and data from <a href=\"https://www.sportradar.com\">Sportradar</a>.",
+    "allowContentReactions": false,
+    "allowSearch": true,
+    "isLiveBlog": false,
+    "links": {
+      "api": {
+        "news": {
+          "href": "https://content.core.api.espn.com/v1/sports/news/50889840"
+        },
+        "self": {
+          "href": "https://content.core.api.espn.com/v1/sports/news/50889840"
+        }
+      },
+      "app": {
+        "sportscenter": {
+          "href": "sportscenter://x-callback-url/showStory?uid=50889840"
+        }
+      },
+      "mobile": {
+        "href": "http://m.espn.go.com/nba/story?storyId=50889840"
+      },
+      "web": {
+        "href": "http://www.espn.com/nba/preview?gameId=401910200"
+      }
+    },
+    "metrics": [
+      {
+        "count": 0,
+        "type": "views"
+      },
+      {
+        "count": 0,
+        "type": "fShares"
+      },
+      {
+        "count": 0,
+        "type": "tweets"
+      },
+      {
+        "count": 0,
+        "type": "comments"
+      },
+      {
+        "count": 0,
+        "type": "emails"
+      },
+      {
+        "count": 0,
+        "type": "votes"
+      },
+      {
+        "count": 0,
+        "type": "popularity"
+      }
+    ],
+    "premium": false
+  },
+  "videos": [],
   "header": {
     "id": "401910200",
     "uid": "s:40~l:46~e:401910200",
@@ -5059,7 +5275,7 @@
         "commentaryAvailable": false,
         "liveAvailable": false,
         "onWatchESPN": false,
-        "recent": false,
+        "recent": true,
         "wallclockAvailable": false,
         "boxscoreSource": "none",
         "playByPlaySource": "none",
@@ -5531,8 +5747,8 @@
             "awayTeamOdds": {
               "favorite": true,
               "underdog": false,
-              "moneyLine": -142,
-              "spreadOdds": -112.0,
+              "moneyLine": -147,
+              "spreadOdds": -103.0,
               "open": {
                 "favorite": true,
                 "pointSpread": {
@@ -5558,24 +5774,24 @@
               },
               "current": {
                 "pointSpread": {
-                  "alternateDisplayValue": "-2.5",
-                  "american": "-2.5"
+                  "alternateDisplayValue": "-3.5",
+                  "american": "-3.5"
                 },
                 "spread": {
-                  "value": 1.89,
-                  "displayValue": "25/28",
-                  "alternateDisplayValue": "-112",
-                  "decimal": 1.89,
-                  "fraction": "25/28",
-                  "american": "-112"
+                  "value": 1.97,
+                  "displayValue": "100/103",
+                  "alternateDisplayValue": "-103",
+                  "decimal": 1.97,
+                  "fraction": "100/103",
+                  "american": "-103"
                 },
                 "moneyLine": {
-                  "value": 1.7,
-                  "displayValue": "50/71",
-                  "alternateDisplayValue": "-142",
-                  "decimal": 1.7,
-                  "fraction": "50/71",
-                  "american": "-142"
+                  "value": 1.68,
+                  "displayValue": "100/147",
+                  "alternateDisplayValue": "-147",
+                  "decimal": 1.68,
+                  "fraction": "100/147",
+                  "american": "-147"
                 }
               },
               "team": {
@@ -5585,8 +5801,8 @@
             "homeTeamOdds": {
               "favorite": false,
               "underdog": true,
-              "moneyLine": 120,
-              "spreadOdds": -108.0,
+              "moneyLine": 124,
+              "spreadOdds": -118.0,
               "open": {
                 "favorite": false,
                 "pointSpread": {
@@ -5612,24 +5828,24 @@
               },
               "current": {
                 "pointSpread": {
-                  "alternateDisplayValue": "+2.5",
-                  "american": "+2.5"
+                  "alternateDisplayValue": "+3.5",
+                  "american": "+3.5"
                 },
                 "spread": {
-                  "value": 1.92,
-                  "displayValue": "25/27",
-                  "alternateDisplayValue": "-108",
-                  "decimal": 1.92,
-                  "fraction": "25/27",
-                  "american": "-108"
+                  "value": 1.84,
+                  "displayValue": "50/59",
+                  "alternateDisplayValue": "-118",
+                  "decimal": 1.84,
+                  "fraction": "50/59",
+                  "american": "-118"
                 },
                 "moneyLine": {
-                  "value": 2.2,
-                  "displayValue": "6/5",
-                  "alternateDisplayValue": "+120",
-                  "decimal": 2.2,
-                  "fraction": "6/5",
-                  "american": "+120"
+                  "value": 2.24,
+                  "displayValue": "31/25",
+                  "alternateDisplayValue": "+124",
+                  "decimal": 2.24,
+                  "fraction": "31/25",
+                  "american": "+124"
                 }
               },
               "team": {
@@ -5638,24 +5854,24 @@
             },
             "current": {
               "over": {
-                "value": 1.91,
-                "displayValue": "100/109",
-                "alternateDisplayValue": "-109",
-                "decimal": 1.91,
-                "fraction": "100/109",
-                "american": "-109"
+                "value": 1.88,
+                "displayValue": "100/113",
+                "alternateDisplayValue": "-113",
+                "decimal": 1.88,
+                "fraction": "100/113",
+                "american": "-113"
               },
               "under": {
-                "value": 1.9,
-                "displayValue": "100/111",
-                "alternateDisplayValue": "-111",
-                "decimal": 1.9,
-                "fraction": "100/111",
-                "american": "-111"
+                "value": 1.93,
+                "displayValue": "100/107",
+                "alternateDisplayValue": "-107",
+                "decimal": 1.93,
+                "fraction": "100/107",
+                "american": "-107"
               },
               "total": {
-                "alternateDisplayValue": "236.5",
-                "american": "236.5"
+                "alternateDisplayValue": "234.5",
+                "american": "234.5"
               }
             },
             "propBets": [
@@ -5781,32 +5997,32 @@
               },
               {
                 "type": {
-                  "id": "2",
-                  "name": "Total Assists"
+                  "id": "1",
+                  "name": "Total Points"
                 }
               },
               {
                 "type": {
-                  "id": "2",
-                  "name": "Total Assists"
+                  "id": "1",
+                  "name": "Total Points"
                 }
               },
               {
                 "type": {
-                  "id": "2",
-                  "name": "Total Assists"
+                  "id": "1",
+                  "name": "Total Points"
                 }
               },
               {
                 "type": {
-                  "id": "2",
-                  "name": "Total Assists"
+                  "id": "1",
+                  "name": "Total Points"
                 }
               },
               {
                 "type": {
-                  "id": "2",
-                  "name": "Total Assists"
+                  "id": "1",
+                  "name": "Total Points"
                 }
               }
             ]
@@ -6166,290 +6382,7 @@
       ]
     }
   },
-  "article": {
-    "id": 50889840,
-    "nowId": "1-50889840",
-    "contentKey": "50889840-1-22-1",
-    "dataSourceIdentifier": "701b0f5e24840",
-    "publishedkey": "nba401910200",
-    "type": "Preview",
-    "gameId": "401910200",
-    "headline": "Kings face the Jazz on 3-game skid",
-    "description": "Utah Jazz (8-24, 12th in the Western Conference) vs. Sacramento Kings (4-25, 15th in the Western Conference)",
-    "title": "Kings face the Jazz on 3-game skid",
-    "linkText": "Kings face the Jazz on 3-game skid",
-    "categorized": "2026-12-27T07:04:37Z",
-    "originallyPosted": "2026-12-27T07:04:36Z",
-    "lastModified": "2026-12-27T07:04:37Z",
-    "published": "2026-12-27T07:04:36Z",
-    "root": "nba",
-    "section": "NBA",
-    "source": "Data Skrive",
-    "images": [],
-    "video": [],
-    "categories": [
-      {
-        "id": 9577,
-        "type": "league",
-        "uid": "s:40~l:46",
-        "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
-        "description": "NBA",
-        "sportId": 46,
-        "leagueId": 46,
-        "league": {
-          "id": 46,
-          "description": "NBA",
-          "abbreviation": "NBA",
-          "links": {
-            "mobile": {
-              "leagues": {
-                "href": "https://www.espn.com/nba/"
-              }
-            },
-            "web": {
-              "leagues": {
-                "href": "https://www.espn.com/nba/"
-              }
-            }
-          }
-        }
-      },
-      {
-        "id": 4676,
-        "type": "team",
-        "uid": "s:40~l:46~t:23",
-        "guid": "e266c4ea-9af3-1bd8-06fb-fd608fd30e26",
-        "description": "Sacramento Kings",
-        "sportId": 46,
-        "teamId": 23,
-        "team": {
-          "id": 23,
-          "description": "Sacramento Kings",
-          "abbreviation": "SAC",
-          "shortDisplayName": "Kings",
-          "links": {
-            "mobile": {
-              "teams": {
-                "href": "https://www.espn.com/nba/team/_/name/sac/sacramento-kings"
-              }
-            },
-            "web": {
-              "teams": {
-                "href": "https://www.espn.com/nba/team/_/name/sac/sacramento-kings"
-              }
-            }
-          }
-        }
-      },
-      {
-        "id": 4564,
-        "type": "team",
-        "uid": "s:40~l:46~t:26",
-        "guid": "77cea2fb-1388-b7c8-d171-2e72b3aecbfb",
-        "description": "Utah Jazz",
-        "sportId": 46,
-        "teamId": 26,
-        "team": {
-          "id": 26,
-          "description": "Utah Jazz",
-          "abbreviation": "UTAH",
-          "shortDisplayName": "Jazz",
-          "links": {
-            "mobile": {
-              "teams": {
-                "href": "https://www.espn.com/nba/team/_/name/utah/utah-jazz"
-              }
-            },
-            "web": {
-              "teams": {
-                "href": "https://www.espn.com/nba/team/_/name/utah/utah-jazz"
-              }
-            }
-          }
-        }
-      },
-      {
-        "type": "event",
-        "uid": "s:40~l:46~e:401910200",
-        "guid": "5b7d0cf3-9afb-3ea9-b1bc-e81b43f3bed8",
-        "description": "Utah Jazz @ Sacramento Kings",
-        "eventId": 401910200,
-        "event": {
-          "id": 401910200,
-          "sport": "basketball",
-          "league": "nba",
-          "description": "Utah Jazz @ Sacramento Kings"
-        }
-      }
-    ],
-    "keywords": [
-      "NBA",
-      "Sacramento Kings",
-      "Utah Jazz",
-      "Utah Jazz @ Sacramento Kings"
-    ],
-    "story": "<a href=\"http://www.espn.com/nba/team/_/name/utah/utah-jazz\">Utah Jazz</a> (8-24, 12th in the Western Conference) vs. <a href=\"http://www.espn.com/nba/team/_/name/sac/sacramento-kings\">Sacramento Kings</a> (4-25, 15th in the Western Conference)\n\n\r\n              Sacramento, California; Sunday, 6 p.m. EST\n\n\r\n              LINE: Jazz -2.5; over/under is 233.5\n\n\r\n              BOTTOM LINE: Sacramento enters the matchup with Utah after losing three in a row.\n\n\r\n              The Kings are 3-21 in conference games. Sacramento gives up 118.7 points to opponents and has been outscored by 11.9 points per game.\n\n\r\n              The Jazz have gone 6-18 against Western Conference opponents. Utah has a 4-12 record in games decided by at least 10 points.\n\n\r\n              The Kings average 106.8 points per game, 10.5 fewer points than the 117.3 the Jazz allow. The Jazz average 13.3 made 3-pointers per game this season, 0.2 more makes per game than the Kings give up.\n\n\r\n              TOP PERFORMERS: <a href=\"http://www.espn.com/nba/player/_/id/5142620/darius-acuff-jr\">Darius Acuff Jr</a>. is averaging 24.6 points and 7.3 assists for the Kings. <a href=\"http://www.espn.com/nba/player/_/id/4065732/de'andre-hunter\">De'Andre Hunter</a> is averaging 2.2 made 3-pointers over the last 10 games.\n\n\r\n              <a href=\"http://www.espn.com/nba/player/_/id/4433627/keyonte-george\">Keyonte George</a> is averaging 20.2 points and 7.1 assists for the Jazz. <a href=\"http://www.espn.com/nba/player/_/id/4873138/ace-bailey\">Ace Bailey</a> is averaging 16.6 points over the past 10 games.\n\n\r\n              LAST 10 GAMES: Kings: 2-8, averaging 107.3 points, 42.5 rebounds, 23.1 assists, 8.1 steals and 4.4 blocks per game while shooting 44.8% from the field. Their opponents have averaged 116.9 points per game.\n\n\r\n              Jazz: 3-7, averaging 118.4 points, 40.0 rebounds, 29.0 assists, 8.6 steals and 4.4 blocks per game while shooting 48.4% from the field. Their opponents have averaged 122.8 points.\n\n\r\n              INJURIES: Kings: <a href=\"http://www.espn.com/nba/player/_/id/4395650/leaky-black\">Leaky Black</a>: out (ankle), <a href=\"http://www.espn.com/nba/player/_/id/3907387/ben-simmons\">Ben Simmons</a>: out for season (achilles), <a href=\"http://www.espn.com/nba/player/_/id/4594327/keegan-murray\">Keegan Murray</a>: out (ankle).\n\n\r\n              Jazz: <a href=\"http://www.espn.com/nba/player/_/id/4432811/josh-green\">Josh Green</a>: out (ankle), <a href=\"http://www.espn.com/nba/player/_/id/5041955/darryn-peterson\">Darryn Peterson</a>: out (groin), <a href=\"http://www.espn.com/nba/player/_/id/3102530/jusuf-nurkic\">Jusuf Nurkic</a>: day to day (foot).\n\n\r\n              ------\n\n\r\n              The Associated Press created this story using technology provided by <a href=\"https://www.dataskrive.com/\">Data Skrive</a> and data from <a href=\"https://www.sportradar.com\">Sportradar</a>.",
-    "allowContentReactions": false,
-    "allowSearch": true,
-    "isLiveBlog": false,
-    "links": {
-      "api": {
-        "news": {
-          "href": "https://content.core.api.espn.com/v1/sports/news/50889840"
-        },
-        "self": {
-          "href": "https://content.core.api.espn.com/v1/sports/news/50889840"
-        }
-      },
-      "app": {
-        "sportscenter": {
-          "href": "sportscenter://x-callback-url/showStory?uid=50889840"
-        }
-      },
-      "mobile": {
-        "href": "http://m.espn.go.com/nba/story?storyId=50889840"
-      },
-      "web": {
-        "href": "http://www.espn.com/nba/preview?gameId=401910200"
-      }
-    },
-    "metrics": [
-      {
-        "count": 0,
-        "type": "views"
-      },
-      {
-        "count": 0,
-        "type": "fShares"
-      },
-      {
-        "count": 0,
-        "type": "tweets"
-      },
-      {
-        "count": 0,
-        "type": "comments"
-      },
-      {
-        "count": 0,
-        "type": "emails"
-      },
-      {
-        "count": 0,
-        "type": "votes"
-      },
-      {
-        "count": 0,
-        "type": "popularity"
-      }
-    ],
-    "premium": false
-  },
-  "videos": [],
   "wallclockAvailable": false,
-  "ticketsInfo": {
-    "tickets": [
-      {
-        "ticketName": "All NBA Tickets",
-        "ticketLink": "https://www.vividseats.com/nba-basketball/?wsUser=717",
-        "type": "league"
-      },
-      {
-        "ticketName": "All Kings Tickets",
-        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets--sports-nba-basketball/performer/748?wsUser=717",
-        "type": "team"
-      },
-      {
-        "ticketName": "12/27 vs Jazz 370 tickets left",
-        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-12-27-2026/production/7431607?wsUser=717",
-        "type": "event"
-      },
-      {
-        "ticketName": "12/29 vs 76ers 931 tickets left",
-        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-12-29-2026/production/7431609?wsUser=717",
-        "type": "event"
-      },
-      {
-        "ticketName": "12/31 vs Nets 686 tickets left",
-        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-12-31-2026/production/7431611?wsUser=717",
-        "type": "event"
-      },
-      {
-        "ticketName": "1/2 @ Suns 2396 tickets left",
-        "ticketLink": "https://www.vividseats.com/phoenix-suns-tickets-mortgage-matchup-center-1-2-2027/production/7431576?wsUser=717",
-        "type": "event"
-      },
-      {
-        "ticketName": "1/3 @ Thunder 932 tickets left",
-        "ticketLink": "https://www.vividseats.com/oklahoma-city-thunder-tickets-paycom-center-1-3-2027/production/7431132?wsUser=717",
-        "type": "event"
-      },
-      {
-        "ticketName": "1/5 vs Pistons 1030 tickets left",
-        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-1-5-2027/production/7431613?wsUser=717",
-        "type": "event"
-      },
-      {
-        "ticketName": "1/7 vs Bulls 1101 tickets left",
-        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-1-7-2027/production/7431615?wsUser=717",
-        "type": "event"
-      },
-      {
-        "ticketName": "1/8 vs Knicks 1020 tickets left",
-        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-1-8-2027/production/7431617?wsUser=717",
-        "type": "event"
-      },
-      {
-        "ticketName": "1/10 vs Hornets 866 tickets left",
-        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-1-10-2027/production/7431619?wsUser=717",
-        "type": "event"
-      },
-      {
-        "ticketName": "1/12 @ Warriors 2546 tickets left",
-        "ticketLink": "https://www.vividseats.com/golden-state-warriors-tickets-chase-center-1-12-2027/production/7431270?wsUser=717",
-        "type": "event"
-      },
-      {
-        "ticketName": "1/14 vs Clippers 1069 tickets left",
-        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-1-14-2027/production/7431621?wsUser=717",
-        "type": "event"
-      },
-      {
-        "ticketName": "1/15 @ Trail Blazers 1788 tickets left",
-        "ticketLink": "https://www.vividseats.com/portland-trail-blazers-tickets-moda-center-1-15-2027/production/7431623?wsUser=717",
-        "type": "event"
-      },
-      {
-        "ticketName": "1/17 @ Jazz 2360 tickets left",
-        "ticketLink": "https://www.vividseats.com/utah-jazz-tickets-delta-center-1-17-2027/production/7431625?wsUser=717",
-        "type": "event"
-      },
-      {
-        "ticketName": "1/19 vs Lakers 1068 tickets left",
-        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-1-19-2027/production/7431627?wsUser=717",
-        "type": "event"
-      },
-      {
-        "ticketName": "1/20 vs Bucks 1133 tickets left",
-        "ticketLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-1-20-2027/production/7431629?wsUser=717",
-        "type": "event"
-      }
-    ],
-    "seatSituation": {
-      "opponentTeamName": "Jazz",
-      "currentTeamName": "Kings",
-      "venueName": "Golden 1 Center",
-      "summary": "Tickets as low as $41",
-      "date": "2026-12-27T23:00Z",
-      "dateDay": "Sun",
-      "homeAway": "home",
-      "eventLink": "https://www.vividseats.com/sacramento-kings-tickets-golden-1-center-12-27-2026/production/7431607?wsUser=717",
-      "venueLink": "https://www.vividseats.com/golden-1-center-tickets/venue/14626?wsUser=717",
-      "genericLink": "https://www.vividseats.com/?wsUser=717",
-      "teamLink": "https://www.vividseats.com/sacramento-kings-tickets--sports-nba-basketball/performer/748?wsUser=717",
-      "timeValid": true
-    }
-  },
   "meta": {
     "gp_topic": "gp-basketball-nba-401910200",
     "gameSwitcherEnabled": true,
